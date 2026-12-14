@@ -12,7 +12,8 @@ const path = require('path'), http = require('http'), fs = require('fs'), os = r
 function req(...names) { for (const n of names) { try { return require(n); } catch (e) { /* next */ } } return null; }
 const puppeteer = req('puppeteer', 'puppeteer-core');
 const FF = process.env.FFMPEG || req('ffmpeg-static') || 'ffmpeg';
-const THREE_DIR = (() => { try { return path.dirname(require.resolve('three/package.json')); } catch (e) { return null; } })();
+// three's package.json is not in its "exports" (three ≥0.16x), so resolve the main entry (build/three.cjs) and go up from build/
+const THREE_DIR = (() => { try { return path.dirname(path.dirname(require.resolve('three'))); } catch (e) { return null; } })();
 const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript', '.json': 'application/json', '.ttf': 'font/ttf',
   '.otf': 'font/otf', '.woff': 'font/woff', '.woff2': 'font/woff2', '.png': 'image/png', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml',
   '.wav': 'audio/wav', '.mp3': 'audio/mpeg' };
