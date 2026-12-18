@@ -12,7 +12,8 @@ const path = require('path'), http = require('http'), fs = require('fs'), os = r
 function req(...names) { for (const n of names) { try { return require(n); } catch (e) { /* next */ } } return null; }
 const puppeteer = req('puppeteer', 'puppeteer-core');
 const FF = process.env.FFMPEG || req('ffmpeg-static') || 'ffmpeg';
-const THREE_DIR = (() => { try { return path.dirname(require.resolve('three/package.json')); } catch (e) { return null; } })();
+const THREE_DIR = (() => { try { return path.dirname(require.resolve('three/package.json')); } catch (e) { /* package.json not exported */ }
+  try { return path.resolve(path.dirname(require.resolve('three')), '..'); } catch (e) { return null; } })();
 const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript', '.json': 'application/json', '.ttf': 'font/ttf',
   '.otf': 'font/otf', '.woff': 'font/woff', '.woff2': 'font/woff2', '.png': 'image/png', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml',
   '.wav': 'audio/wav', '.mp3': 'audio/mpeg' };
@@ -38,7 +39,7 @@ async function launch(gpu) {
   const args = ['--no-sandbox', '--disable-dev-shm-usage', '--force-color-profile=srgb', '--ignore-gpu-blocklist'];
   if (!gpu) args.push('--use-angle=swiftshader', '--enable-unsafe-swiftshader');
   for (let k = 0; ; k++) {
-    try { return await puppeteer.launch({ executablePath: process.env.CHROME || undefined, headless: true, args }); }
+    try { return await puppeteer.launch({ executablePath: process.env.CHROME || undefined, headless: true, args, protocolTimeout: +(process.env.PROTOCOL_TIMEOUT || 1800000) }); }
     catch (e) { if (k >= 4) throw e; console.log('browser launch retry', k + 1, e.message.split('\n')[0]); await new Promise(r => setTimeout(r, 3000)); }
   }
 }
