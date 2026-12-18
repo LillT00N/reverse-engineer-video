@@ -26,7 +26,11 @@ def chain():
 def coin():
     t = S.t_(1.0); x = sum(np.sin(2 * np.pi * f * t) * np.exp(-t / d) for f, d in [(2637, .35), (3520, .25), (5274, .12)])
     return x * S.att(t, .002) / 2
-SFX = {'shot': (shot(), -9), 'whoosh': (S.sfx('whoosh'), -16), 'stamp': (S.sfx('stamp'), -10), 'buzz': (S.sfx('thud'), -9),
+def clang():
+    t = S.t_(0.5); x = sum(np.sin(2 * np.pi * f * t) * np.exp(-t / d) for f, d in [(1850, .12), (2710, .08), (4120, .05)])
+    x = x + S.ff(rng.standard_normal(len(t)), 'highpass=f=2500') * np.exp(-t / .01) * .3
+    return x * S.att(t, .0005) / np.abs(x).max()
+SFX = {'clang': (clang(), -14), 'thud': (S.sfx('thud'), -11),'shot': (shot(), -9), 'whoosh': (S.sfx('whoosh'), -16), 'stamp': (S.sfx('stamp'), -10), 'buzz': (S.sfx('thud'), -9),
        'chain': (chain(), -14), 'coin': (coin(), -12), 'pop': (S.sfx('pop'), -12)}
 
 m = S.music(dur, 112)[:len(mix)]; m = np.pad(m, (0, len(mix) - len(m)))
