@@ -1,0 +1,635 @@
+{
+ "duration": 42.134,
+ "lines": [
+  {
+   "id": "s1",
+   "start": 0.15,
+   "end": 2.656,
+   "text": "What if nobody on Earth could ever get sick again?",
+   "words": [
+    {
+     "w": "What",
+     "start": 0.15,
+     "end": 0.25
+    },
+    {
+     "w": "if",
+     "start": 0.25,
+     "end": 0.35
+    },
+    {
+     "w": "nobody",
+     "start": 0.35,
+     "end": 0.63
+    },
+    {
+     "w": "on",
+     "start": 0.63,
+     "end": 1.07
+    },
+    {
+     "w": "Earth",
+     "start": 1.07,
+     "end": 1.29
+    },
+    {
+     "w": "could",
+     "start": 1.29,
+     "end": 1.57
+    },
+    {
+     "w": "ever",
+     "start": 1.57,
+     "end": 1.73
+    },
+    {
+     "w": "get",
+     "start": 1.73,
+     "end": 1.97
+    },
+    {
+     "w": "sick",
+     "start": 1.97,
+     "end": 2.19
+    },
+    {
+     "w": "again?",
+     "start": 2.19,
+     "end": 2.43
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "start": 3.006,
+   "end": 6.573,
+   "text": "No colds. No flu. No germs at all. Starting tomorrow.",
+   "words": [
+    {
+     "w": "No",
+     "start": 3.006,
+     "end": 3.126
+    },
+    {
+     "w": "colds.",
+     "start": 3.126,
+     "end": 3.766
+    },
+    {
+     "w": "No",
+     "start": 3.926,
+     "end": 4.006
+    },
+    {
+     "w": "flu.",
+     "start": 4.006,
+     "end": 4.306
+    },
+    {
+     "w": "No",
+     "start": 4.586,
+     "end": 4.706
+    },
+    {
+     "w": "germs",
+     "start": 4.706,
+     "end": 5.146
+    },
+    {
+     "w": "at",
+     "start": 5.146,
+     "end": 5.286
+    },
+    {
+     "w": "all.",
+     "start": 5.286,
+     "end": 5.486
+    },
+    {
+     "w": "Starting",
+     "start": 5.486,
+     "end": 5.886
+    },
+    {
+     "w": "tomorrow.",
+     "start": 5.886,
+     "end": 6.266
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "start": 6.873,
+   "end": 11.177,
+   "text": "Day one. Hospitals go quiet. The waiting room is completely empty.",
+   "words": [
+    {
+     "w": "Day",
+     "start": 6.873,
+     "end": 6.993
+    },
+    {
+     "w": "one.",
+     "start": 6.993,
+     "end": 7.233
+    },
+    {
+     "w": "Hospitals",
+     "start": 7.473,
+     "end": 7.813
+    },
+    {
+     "w": "go",
+     "start": 7.813,
+     "end": 8.213
+    },
+    {
+     "w": "quiet.",
+     "start": 8.213,
+     "end": 8.653
+    },
+    {
+     "w": "The",
+     "start": 9.173,
+     "end": 9.233
+    },
+    {
+     "w": "waiting",
+     "start": 9.233,
+     "end": 9.433
+    },
+    {
+     "w": "room",
+     "start": 9.433,
+     "end": 9.793
+    },
+    {
+     "w": "is",
+     "start": 9.793,
+     "end": 10.013
+    },
+    {
+     "w": "completely",
+     "start": 10.013,
+     "end": 10.413
+    },
+    {
+     "w": "empty.",
+     "start": 10.413,
+     "end": 10.893
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "start": 11.477,
+   "end": 14.763,
+   "text": "Medicine companies panic. Their stock crashes overnight.",
+   "words": [
+    {
+     "w": "Medicine",
+     "start": 11.477,
+     "end": 11.677
+    },
+    {
+     "w": "companies",
+     "start": 11.677,
+     "end": 12.377
+    },
+    {
+     "w": "panic.",
+     "start": 12.377,
+     "end": 12.757
+    },
+    {
+     "w": "Their",
+     "start": 13.157,
+     "end": 13.277
+    },
+    {
+     "w": "stock",
+     "start": 13.277,
+     "end": 13.557
+    },
+    {
+     "w": "crashes",
+     "start": 13.557,
+     "end": 14.017
+    },
+    {
+     "w": "overnight.",
+     "start": 14.017,
+     "end": 14.497
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "start": 15.063,
+   "end": 17.541,
+   "text": "Your boss loves it. No more sick days. Ever.",
+   "words": [
+    {
+     "w": "Your",
+     "start": 15.063,
+     "end": 15.163
+    },
+    {
+     "w": "boss",
+     "start": 15.163,
+     "end": 15.363
+    },
+    {
+     "w": "loves",
+     "start": 15.363,
+     "end": 15.703
+    },
+    {
+     "w": "it.",
+     "start": 15.703,
+     "end": 15.923
+    },
+    {
+     "w": "No",
+     "start": 15.923,
+     "end": 16.263
+    },
+    {
+     "w": "more",
+     "start": 16.263,
+     "end": 16.443
+    },
+    {
+     "w": "sick",
+     "start": 16.443,
+     "end": 16.663
+    },
+    {
+     "w": "days.",
+     "start": 16.663,
+     "end": 16.923
+    },
+    {
+     "w": "Ever.",
+     "start": 16.923,
+     "end": 17.363
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "start": 17.841,
+   "end": 21.267,
+   "text": "But surgeons stay busy, because people still break bones.",
+   "words": [
+    {
+     "w": "But",
+     "start": 17.841,
+     "end": 17.921
+    },
+    {
+     "w": "surgeons",
+     "start": 17.921,
+     "end": 18.201
+    },
+    {
+     "w": "stay",
+     "start": 18.201,
+     "end": 18.621
+    },
+    {
+     "w": "busy,",
+     "start": 18.621,
+     "end": 19.061
+    },
+    {
+     "w": "because",
+     "start": 19.061,
+     "end": 19.681
+    },
+    {
+     "w": "people",
+     "start": 19.681,
+     "end": 19.941
+    },
+    {
+     "w": "still",
+     "start": 19.941,
+     "end": 20.301
+    },
+    {
+     "w": "break",
+     "start": 20.301,
+     "end": 20.561
+    },
+    {
+     "w": "bones.",
+     "start": 20.561,
+     "end": 20.861
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "start": 21.567,
+   "end": 28.999,
+   "text": "Armies change too. In the American Civil War, 2 out of 3 soldiers who died were killed by disease, not battle.",
+   "words": [
+    {
+     "w": "Armies",
+     "start": 21.567,
+     "end": 21.847
+    },
+    {
+     "w": "change",
+     "start": 21.847,
+     "end": 22.107
+    },
+    {
+     "w": "too.",
+     "start": 22.107,
+     "end": 22.587
+    },
+    {
+     "w": "In",
+     "start": 23.347,
+     "end": 23.347
+    },
+    {
+     "w": "the",
+     "start": 23.347,
+     "end": 23.447
+    },
+    {
+     "w": "American",
+     "start": 23.447,
+     "end": 23.827
+    },
+    {
+     "w": "Civil",
+     "start": 23.827,
+     "end": 24.187
+    },
+    {
+     "w": "War,",
+     "start": 24.187,
+     "end": 24.647
+    },
+    {
+     "w": "2",
+     "start": 24.967,
+     "end": 25.047
+    },
+    {
+     "w": "out",
+     "start": 25.047,
+     "end": 25.207
+    },
+    {
+     "w": "of",
+     "start": 25.207,
+     "end": 25.287
+    },
+    {
+     "w": "3",
+     "start": 25.287,
+     "end": 25.507
+    },
+    {
+     "w": "soldiers",
+     "start": 25.507,
+     "end": 25.987
+    },
+    {
+     "w": "who",
+     "start": 25.987,
+     "end": 26.247
+    },
+    {
+     "w": "died",
+     "start": 26.247,
+     "end": 26.487
+    },
+    {
+     "w": "were",
+     "start": 26.487,
+     "end": 26.787
+    },
+    {
+     "w": "killed",
+     "start": 26.787,
+     "end": 27.047
+    },
+    {
+     "w": "by",
+     "start": 27.047,
+     "end": 27.347
+    },
+    {
+     "w": "disease,",
+     "start": 27.347,
+     "end": 27.687
+    },
+    {
+     "w": "not",
+     "start": 28.267,
+     "end": 28.447
+    },
+    {
+     "w": "battle.",
+     "start": 28.447,
+     "end": 28.747
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "start": 29.349,
+   "end": 33.348,
+   "text": "Millions of lives saved every single year. Cities fill up fast.",
+   "words": [
+    {
+     "w": "Millions",
+     "start": 29.349,
+     "end": 29.569
+    },
+    {
+     "w": "of",
+     "start": 29.569,
+     "end": 29.789
+    },
+    {
+     "w": "lives",
+     "start": 29.789,
+     "end": 29.989
+    },
+    {
+     "w": "saved",
+     "start": 29.989,
+     "end": 30.469
+    },
+    {
+     "w": "every",
+     "start": 30.469,
+     "end": 30.849
+    },
+    {
+     "w": "single",
+     "start": 30.849,
+     "end": 31.089
+    },
+    {
+     "w": "year.",
+     "start": 31.089,
+     "end": 31.549
+    },
+    {
+     "w": "Cities",
+     "start": 32.249,
+     "end": 32.249
+    },
+    {
+     "w": "fill",
+     "start": 32.249,
+     "end": 32.529
+    },
+    {
+     "w": "up",
+     "start": 32.529,
+     "end": 32.729
+    },
+    {
+     "w": "fast.",
+     "start": 32.729,
+     "end": 32.949
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "start": 33.648,
+   "end": 36.37,
+   "text": "And millions of doctors need a brand new job.",
+   "words": [
+    {
+     "w": "And",
+     "start": 33.648,
+     "end": 33.748
+    },
+    {
+     "w": "millions",
+     "start": 33.748,
+     "end": 33.908
+    },
+    {
+     "w": "of",
+     "start": 33.908,
+     "end": 34.188
+    },
+    {
+     "w": "doctors",
+     "start": 34.188,
+     "end": 34.768
+    },
+    {
+     "w": "need",
+     "start": 34.768,
+     "end": 35.128
+    },
+    {
+     "w": "a",
+     "start": 35.128,
+     "end": 35.248
+    },
+    {
+     "w": "brand",
+     "start": 35.248,
+     "end": 35.448
+    },
+    {
+     "w": "new",
+     "start": 35.448,
+     "end": 35.748
+    },
+    {
+     "w": "job.",
+     "start": 35.748,
+     "end": 36.048
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "start": 36.72,
+   "end": 39.934,
+   "text": "Would you want a world with no sickness? Tell me in the comments.",
+   "words": [
+    {
+     "w": "Would",
+     "start": 36.72,
+     "end": 36.82
+    },
+    {
+     "w": "you",
+     "start": 36.82,
+     "end": 36.9
+    },
+    {
+     "w": "want",
+     "start": 36.9,
+     "end": 37.1
+    },
+    {
+     "w": "a",
+     "start": 37.1,
+     "end": 37.22
+    },
+    {
+     "w": "world",
+     "start": 37.22,
+     "end": 37.48
+    },
+    {
+     "w": "with",
+     "start": 37.48,
+     "end": 37.68
+    },
+    {
+     "w": "no",
+     "start": 37.68,
+     "end": 37.88
+    },
+    {
+     "w": "sickness?",
+     "start": 37.88,
+     "end": 38.16
+    },
+    {
+     "w": "Tell",
+     "start": 38.96,
+     "end": 38.96
+    },
+    {
+     "w": "me",
+     "start": 38.96,
+     "end": 39.12
+    },
+    {
+     "w": "in",
+     "start": 39.12,
+     "end": 39.22
+    },
+    {
+     "w": "the",
+     "start": 39.22,
+     "end": 39.3
+    },
+    {
+     "w": "comments.",
+     "start": 39.3,
+     "end": 39.64
+    }
+   ]
+  }
+ ]
+}

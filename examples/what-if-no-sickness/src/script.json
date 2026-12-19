@@ -1,0 +1,12 @@
+{"lead": 0.15, "tail": 2.2, "voice": "am_michael", "speed": 1.12, "lines": [
+ {"id": "s1", "text": "What if nobody on Earth could ever get sick again?", "gap": 0.35},
+ {"id": "s2", "text": "No colds. No flu. No germs at all. Starting tomorrow.", "gap": 0.3},
+ {"id": "s3", "text": "Day one. Hospitals go quiet. The waiting room is completely empty.", "gap": 0.3},
+ {"id": "s4", "text": "Medicine companies panic. Their stock crashes overnight.", "gap": 0.3},
+ {"id": "s5", "text": "Your boss loves it. No more sick days. Ever.", "gap": 0.3},
+ {"id": "s6", "text": "But surgeons stay busy, because people still break bones.", "gap": 0.3},
+ {"id": "s7", "text": "Armies change too. In the American Civil War, two out of three soldiers who died were killed by disease, not battle.", "cap": "Armies change too. In the American Civil War, 2 out of 3 soldiers who died were killed by disease, not battle.", "gap": 0.35},
+ {"id": "s8", "text": "Millions of lives saved every single year. Cities fill up fast.", "gap": 0.3},
+ {"id": "s9", "text": "And millions of doctors need a brand new job.", "gap": 0.35},
+ {"id": "s10", "text": "Would you want a world with no sickness? Tell me in the comments.", "gap": 0.0}
+]}
