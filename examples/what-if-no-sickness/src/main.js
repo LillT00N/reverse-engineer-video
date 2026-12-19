@@ -234,7 +234,9 @@ function mii(o) {
       rrect(-26, -206, 66, 26, 12); path('#ffffff', INK, 3.5); seg(-6, -204, 0, -182, 'rgba(43,33,24,.25)', 2); circ(-30, -193, 12, sk, INK, 3); hands.push([-30, -193]); return; }
     // sleeves like the reference: thick tubes hanging almost straight from a rounded shoulder, a cuff, a mitten hand
     const d_ = Math.hypot(hx - Sx, hy - Sy), seg_ = Math.max(54, d_ / 2 + 1);
-    let [ex, ey] = ik(Sx, Sy, hx, hy, seg_, seg_, sd);
+    // arms stay straight; they only bend at the elbow for moves that need it (hands on hips, facepalm, salute, flipping, crossed)
+    const bends = ['hips', 'face', 'salute', 'flip', 'cross'].includes(pose);
+    let [ex, ey] = bends ? ik(Sx, Sy, hx, hy, seg_, seg_, sd) : [(Sx + hx) / 2, (Sy + hy) / 2];
     if (outward !== 1) { ex += sd * 30; }
     const sleeve = () => { ctx.beginPath(); ctx.moveTo(Sx, Sy); ctx.lineTo(ex, ey); ctx.lineTo(hx, hy); };
     ctx.lineJoin = 'round'; ctx.lineCap = 'round';
