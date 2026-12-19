@@ -1,0 +1,738 @@
+{
+ "duration": 47.409,
+ "lines": [
+  {
+   "id": "s1",
+   "start": 0.15,
+   "end": 1.921,
+   "text": "What if you got faster every second?",
+   "words": [
+    {
+     "w": "What",
+     "start": 0.15,
+     "end": 0.25
+    },
+    {
+     "w": "if",
+     "start": 0.25,
+     "end": 0.33
+    },
+    {
+     "w": "you",
+     "start": 0.33,
+     "end": 0.45
+    },
+    {
+     "w": "got",
+     "start": 0.45,
+     "end": 0.59
+    },
+    {
+     "w": "faster",
+     "start": 0.59,
+     "end": 0.99
+    },
+    {
+     "w": "every",
+     "start": 0.99,
+     "end": 1.41
+    },
+    {
+     "w": "second?",
+     "start": 1.41,
+     "end": 1.73
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "start": 2.272,
+   "end": 6.779,
+   "text": "Here's the rule. Every second, you gain 1 mile per hour. And you can't stop.",
+   "words": [
+    {
+     "w": "Here's",
+     "start": 2.272,
+     "end": 2.492
+    },
+    {
+     "w": "the",
+     "start": 2.492,
+     "end": 2.612
+    },
+    {
+     "w": "rule.",
+     "start": 2.612,
+     "end": 2.872
+    },
+    {
+     "w": "Every",
+     "start": 3.292,
+     "end": 3.532
+    },
+    {
+     "w": "second,",
+     "start": 3.532,
+     "end": 3.952
+    },
+    {
+     "w": "you",
+     "start": 3.952,
+     "end": 4.112
+    },
+    {
+     "w": "gain",
+     "start": 4.112,
+     "end": 4.312
+    },
+    {
+     "w": "1",
+     "start": 4.312,
+     "end": 4.531
+    },
+    {
+     "w": "mile",
+     "start": 4.531,
+     "end": 4.792
+    },
+    {
+     "w": "per",
+     "start": 4.792,
+     "end": 5.031
+    },
+    {
+     "w": "hour.",
+     "start": 5.031,
+     "end": 5.412
+    },
+    {
+     "w": "And",
+     "start": 5.412,
+     "end": 5.832
+    },
+    {
+     "w": "you",
+     "start": 5.832,
+     "end": 5.952
+    },
+    {
+     "w": "can't",
+     "start": 5.952,
+     "end": 6.252
+    },
+    {
+     "w": "stop.",
+     "start": 6.252,
+     "end": 6.531
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "start": 7.079,
+   "end": 9.645,
+   "text": "10 seconds in, you're jogging. Kinda nice.",
+   "words": [
+    {
+     "w": "10",
+     "start": 7.079,
+     "end": 7.239
+    },
+    {
+     "w": "seconds",
+     "start": 7.239,
+     "end": 7.539
+    },
+    {
+     "w": "in,",
+     "start": 7.539,
+     "end": 7.759
+    },
+    {
+     "w": "you're",
+     "start": 7.759,
+     "end": 7.919
+    },
+    {
+     "w": "jogging.",
+     "start": 7.919,
+     "end": 8.379
+    },
+    {
+     "w": "Kinda",
+     "start": 8.699,
+     "end": 8.979
+    },
+    {
+     "w": "nice.",
+     "start": 8.979,
+     "end": 9.359
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "start": 9.895,
+   "end": 13.489,
+   "text": "30 seconds. You just passed the fastest human who ever lived.",
+   "words": [
+    {
+     "w": "30",
+     "start": 9.895,
+     "end": 10.115
+    },
+    {
+     "w": "seconds.",
+     "start": 10.115,
+     "end": 10.455
+    },
+    {
+     "w": "You",
+     "start": 10.895,
+     "end": 11.075
+    },
+    {
+     "w": "just",
+     "start": 11.075,
+     "end": 11.215
+    },
+    {
+     "w": "passed",
+     "start": 11.215,
+     "end": 11.475
+    },
+    {
+     "w": "the",
+     "start": 11.475,
+     "end": 11.695
+    },
+    {
+     "w": "fastest",
+     "start": 11.695,
+     "end": 12.075
+    },
+    {
+     "w": "human",
+     "start": 12.075,
+     "end": 12.475
+    },
+    {
+     "w": "who",
+     "start": 12.475,
+     "end": 12.715
+    },
+    {
+     "w": "ever",
+     "start": 12.715,
+     "end": 12.915
+    },
+    {
+     "w": "lived.",
+     "start": 12.915,
+     "end": 13.215
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "start": 13.789,
+   "end": 17.933,
+   "text": "1 minute. 60 miles an hour, on foot. Cars are honking at you.",
+   "words": [
+    {
+     "w": "1",
+     "start": 13.789,
+     "end": 13.929
+    },
+    {
+     "w": "minute.",
+     "start": 13.929,
+     "end": 14.209
+    },
+    {
+     "w": "60",
+     "start": 14.429,
+     "end": 14.789
+    },
+    {
+     "w": "miles",
+     "start": 14.789,
+     "end": 15.049
+    },
+    {
+     "w": "an",
+     "start": 15.049,
+     "end": 15.249
+    },
+    {
+     "w": "hour,",
+     "start": 15.249,
+     "end": 15.589
+    },
+    {
+     "w": "on",
+     "start": 15.589,
+     "end": 15.809
+    },
+    {
+     "w": "foot.",
+     "start": 15.809,
+     "end": 16.089
+    },
+    {
+     "w": "Cars",
+     "start": 16.389,
+     "end": 16.749
+    },
+    {
+     "w": "are",
+     "start": 16.749,
+     "end": 17.069
+    },
+    {
+     "w": "honking",
+     "start": 17.069,
+     "end": 17.469
+    },
+    {
+     "w": "at",
+     "start": 17.469,
+     "end": 17.689
+    },
+    {
+     "w": "you.",
+     "start": 17.689,
+     "end": 17.869
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "start": 18.233,
+   "end": 21.835,
+   "text": "Your sneakers start smoking, and every bug hits you like a bullet.",
+   "words": [
+    {
+     "w": "Your",
+     "start": 18.233,
+     "end": 18.333
+    },
+    {
+     "w": "sneakers",
+     "start": 18.333,
+     "end": 18.733
+    },
+    {
+     "w": "start",
+     "start": 18.733,
+     "end": 18.973
+    },
+    {
+     "w": "smoking,",
+     "start": 18.973,
+     "end": 19.413
+    },
+    {
+     "w": "and",
+     "start": 19.993,
+     "end": 20.153
+    },
+    {
+     "w": "every",
+     "start": 20.153,
+     "end": 20.413
+    },
+    {
+     "w": "bug",
+     "start": 20.413,
+     "end": 20.693
+    },
+    {
+     "w": "hits",
+     "start": 20.693,
+     "end": 21.013
+    },
+    {
+     "w": "you",
+     "start": 21.013,
+     "end": 21.173
+    },
+    {
+     "w": "like",
+     "start": 21.173,
+     "end": 21.313
+    },
+    {
+     "w": "a",
+     "start": 21.313,
+     "end": 21.433
+    },
+    {
+     "w": "bullet.",
+     "start": 21.433,
+     "end": 21.593
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "start": 22.135,
+   "end": 26.645,
+   "text": "13 minutes. You break the sound barrier. Every window on the street shatters.",
+   "words": [
+    {
+     "w": "13",
+     "start": 22.135,
+     "end": 22.435
+    },
+    {
+     "w": "minutes.",
+     "start": 22.435,
+     "end": 22.815
+    },
+    {
+     "w": "You",
+     "start": 23.235,
+     "end": 23.415
+    },
+    {
+     "w": "break",
+     "start": 23.415,
+     "end": 23.595
+    },
+    {
+     "w": "the",
+     "start": 23.595,
+     "end": 23.775
+    },
+    {
+     "w": "sound",
+     "start": 23.775,
+     "end": 24.035
+    },
+    {
+     "w": "barrier.",
+     "start": 24.035,
+     "end": 24.395
+    },
+    {
+     "w": "Every",
+     "start": 24.795,
+     "end": 24.935
+    },
+    {
+     "w": "window",
+     "start": 24.935,
+     "end": 25.415
+    },
+    {
+     "w": "on",
+     "start": 25.415,
+     "end": 25.655
+    },
+    {
+     "w": "the",
+     "start": 25.655,
+     "end": 25.755
+    },
+    {
+     "w": "street",
+     "start": 25.755,
+     "end": 25.975
+    },
+    {
+     "w": "shatters.",
+     "start": 25.975,
+     "end": 26.395
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "start": 26.995,
+   "end": 32.001,
+   "text": "After 1 hour, you're doing 3,600 miles an hour. You glow like a meteor.",
+   "words": [
+    {
+     "w": "After",
+     "start": 26.995,
+     "end": 27.383
+    },
+    {
+     "w": "1",
+     "start": 27.383,
+     "end": 27.549
+    },
+    {
+     "w": "hour,",
+     "start": 27.549,
+     "end": 27.936
+    },
+    {
+     "w": "you're",
+     "start": 27.936,
+     "end": 28.379
+    },
+    {
+     "w": "doing",
+     "start": 28.379,
+     "end": 28.767
+    },
+    {
+     "w": "3,600",
+     "start": 28.767,
+     "end": 29.154
+    },
+    {
+     "w": "miles",
+     "start": 29.154,
+     "end": 29.541
+    },
+    {
+     "w": "an",
+     "start": 29.541,
+     "end": 29.763
+    },
+    {
+     "w": "hour.",
+     "start": 29.763,
+     "end": 30.15
+    },
+    {
+     "w": "You",
+     "start": 30.15,
+     "end": 30.427
+    },
+    {
+     "w": "glow",
+     "start": 30.427,
+     "end": 30.759
+    },
+    {
+     "w": "like",
+     "start": 30.759,
+     "end": 31.091
+    },
+    {
+     "w": "a",
+     "start": 31.091,
+     "end": 31.257
+    },
+    {
+     "w": "meteor.",
+     "start": 31.257,
+     "end": 31.755
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "start": 32.351,
+   "end": 38.113,
+   "text": "7 hours in, you hit 25,000. Escape velocity. You fly right off the Earth.",
+   "words": [
+    {
+     "w": "7",
+     "start": 32.351,
+     "end": 32.54
+    },
+    {
+     "w": "hours",
+     "start": 32.54,
+     "end": 32.979
+    },
+    {
+     "w": "in,",
+     "start": 32.979,
+     "end": 33.292
+    },
+    {
+     "w": "you",
+     "start": 33.292,
+     "end": 33.606
+    },
+    {
+     "w": "hit",
+     "start": 33.606,
+     "end": 33.92
+    },
+    {
+     "w": "25,000.",
+     "start": 33.92,
+     "end": 34.484
+    },
+    {
+     "w": "Escape",
+     "start": 34.484,
+     "end": 34.986
+    },
+    {
+     "w": "velocity.",
+     "start": 34.986,
+     "end": 35.676
+    },
+    {
+     "w": "You",
+     "start": 35.676,
+     "end": 35.99
+    },
+    {
+     "w": "fly",
+     "start": 35.99,
+     "end": 36.303
+    },
+    {
+     "w": "right",
+     "start": 36.303,
+     "end": 36.742
+    },
+    {
+     "w": "off",
+     "start": 36.742,
+     "end": 37.056
+    },
+    {
+     "w": "the",
+     "start": 37.056,
+     "end": 37.37
+    },
+    {
+     "w": "Earth.",
+     "start": 37.37,
+     "end": 37.871
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "start": 38.463,
+   "end": 42.267,
+   "text": "And after 21 years, you'd be moving at almost the speed of light.",
+   "words": [
+    {
+     "w": "And",
+     "start": 38.463,
+     "end": 38.543
+    },
+    {
+     "w": "after",
+     "start": 38.543,
+     "end": 38.763
+    },
+    {
+     "w": "21",
+     "start": 38.763,
+     "end": 39.103
+    },
+    {
+     "w": "years,",
+     "start": 39.103,
+     "end": 39.643
+    },
+    {
+     "w": "you'd",
+     "start": 40.143,
+     "end": 40.283
+    },
+    {
+     "w": "be",
+     "start": 40.283,
+     "end": 40.343
+    },
+    {
+     "w": "moving",
+     "start": 40.343,
+     "end": 40.663
+    },
+    {
+     "w": "at",
+     "start": 40.663,
+     "end": 40.883
+    },
+    {
+     "w": "almost",
+     "start": 40.883,
+     "end": 41.223
+    },
+    {
+     "w": "the",
+     "start": 41.223,
+     "end": 41.523
+    },
+    {
+     "w": "speed",
+     "start": 41.523,
+     "end": 41.783
+    },
+    {
+     "w": "of",
+     "start": 41.783,
+     "end": 41.923
+    },
+    {
+     "w": "light.",
+     "start": 41.923,
+     "end": 42.143
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "start": 42.667,
+   "end": 45.209,
+   "text": "Would you take this power? Tell me in the comments.",
+   "words": [
+    {
+     "w": "Would",
+     "start": 42.667,
+     "end": 42.787
+    },
+    {
+     "w": "you",
+     "start": 42.787,
+     "end": 42.867
+    },
+    {
+     "w": "take",
+     "start": 42.867,
+     "end": 43.087
+    },
+    {
+     "w": "this",
+     "start": 43.087,
+     "end": 43.327
+    },
+    {
+     "w": "power?",
+     "start": 43.327,
+     "end": 43.727
+    },
+    {
+     "w": "Tell",
+     "start": 44.127,
+     "end": 44.207
+    },
+    {
+     "w": "me",
+     "start": 44.207,
+     "end": 44.387
+    },
+    {
+     "w": "in",
+     "start": 44.387,
+     "end": 44.487
+    },
+    {
+     "w": "the",
+     "start": 44.487,
+     "end": 44.567
+    },
+    {
+     "w": "comments.",
+     "start": 44.567,
+     "end": 44.847
+    }
+   ]
+  }
+ ]
+}
