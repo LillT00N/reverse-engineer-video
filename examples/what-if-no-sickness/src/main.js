@@ -221,21 +221,28 @@ function mii(o) {
     ctx.beginPath(); ctx.moveTo(17, -266); ctx.quadraticCurveTo(26, -240, 22, -226); path(null, INK, 6); ctx.beginPath(); ctx.moveTo(17, -266); ctx.quadraticCurveTo(26, -240, 22, -226); path(null, '#6d7380', 3.5); ball(22, -210, 8, '#c9ccd2', 2.5); }
   // arms
   const wig = Math.sin(NOW * 14 + seed) * 10, sw = Math.sin(ph);
-  const H = { stand: [[-54, -150], [54, -150]], walk: [[-52 - sw * 6, -150 + sw * 14], [52 - sw * 6, -150 - sw * 14]], run: [[-60, -190 + sw * 34], [60, -190 - sw * 34]],
+  const H = { stand: [[-50, -146], [50, -146]], walk: [[-50 - sw * 4, -146 + sw * 12], [50 - sw * 4, -146 - sw * 12]], run: [[-60, -190 + sw * 34], [60, -190 - sw * 34]],
     cheer: [[-86, -372 + wig], [86, -372 - wig]], panic: [[-74 + wig, -330], [74 - wig, -330]], shrug: [[-102, -236], [102, -236]],
-    point: [[-54, -150], [132, -276]], pointL: [[-132, -276], [54, -150]], hips: [[-44, -168], [44, -168]], hold: [[-54, -150], [26, -178]],
-    face: [[-54, -150], [10, -300]], salute: [[-30, -350], [54, -150]], flip: [[-30, -178], [74, -200 + Math.sin(NOW * 9) * 26]], cross: [[24, -196], [-24, -190]],
+    point: [[-50, -146], [132, -276]], pointL: [[-132, -276], [50, -146]], hips: [[-44, -168], [44, -168]], hold: [[-50, -146], [52, -156]],
+    face: [[-50, -146], [10, -300]], salute: [[-30, -350], [50, -146]], flip: [[-30, -178], [74, -200 + Math.sin(NOW * 9) * 26]], cross: [[24, -196], [-24, -190]],
     sling: [[-54, -150], [54, -150]] }[pose] || [[-54, -150], [54, -150]];
   const hands = [];
   [-1, 1].forEach((sd, i) => {
-    const Sx = sd * 40, Sy = -250, [hx, hy] = H[i]; const outward = pose === 'hips' ? 1.6 : 1;
+    const Sx = sd * 37, Sy = -252, [hx, hy] = H[i]; const outward = pose === 'hips' ? 1.6 : 1;
     if (o.sling && sd > 0) { // arm in a cast, held by a sling
       ctx.beginPath(); ctx.moveTo(-30, -262); ctx.lineTo(44, -186); ctx.lineTo(-20, -178); ctx.closePath(); path('#f4f1e8', INK, 3);
       rrect(-26, -206, 66, 26, 12); path('#ffffff', INK, 3.5); seg(-6, -204, 0, -182, 'rgba(43,33,24,.25)', 2); circ(-30, -193, 12, sk, INK, 3); hands.push([-30, -193]); return; }
-    let [ex, ey] = ik(Sx, Sy, hx, hy, 58, 58, sd);
-    if (outward !== 1) { ex = Sx + (ex - Sx) * 1 + sd * 30; }
-    ctx.beginPath(); ctx.moveTo(Sx, Sy); ctx.lineTo(ex, ey); ctx.lineTo(hx, hy); ctx.lineJoin = 'round'; ctx.lineCap = 'round';
-    ctx.strokeStyle = INK; ctx.lineWidth = 25; ctx.stroke(); ctx.strokeStyle = shade(coat, sd < 0 ? .1 : -.06); ctx.lineWidth = 18; ctx.stroke();
+    // sleeves like the reference: thick tubes hanging almost straight from a rounded shoulder, a cuff, a mitten hand
+    const d_ = Math.hypot(hx - Sx, hy - Sy), seg_ = Math.max(54, d_ / 2 + 1);
+    let [ex, ey] = ik(Sx, Sy, hx, hy, seg_, seg_, sd);
+    if (outward !== 1) { ex += sd * 30; }
+    const sleeve = () => { ctx.beginPath(); ctx.moveTo(Sx, Sy); ctx.lineTo(ex, ey); ctx.lineTo(hx, hy); };
+    ctx.lineJoin = 'round'; ctx.lineCap = 'round';
+    sleeve(); ctx.strokeStyle = INK; ctx.lineWidth = 33; ctx.stroke();
+    sleeve(); ctx.strokeStyle = shade(coat, sd < 0 ? .08 : -.08); ctx.lineWidth = 25; ctx.stroke();
+    { const ux = (hx - ex) / (Math.hypot(hx - ex, hy - ey) || 1), uy = (hy - ey) / (Math.hypot(hx - ex, hy - ey) || 1); // lit edge + cuff
+      ctx.beginPath(); ctx.moveTo(Sx - sd * 6, Sy + 4); ctx.lineTo(ex - sd * 7, ey); ctx.lineTo(hx - ux * 14 - sd * 7, hy - uy * 14); ctx.strokeStyle = shade(coat, .3); ctx.lineWidth = 5; ctx.globalAlpha *= .55; ctx.stroke(); ctx.globalAlpha /= .55;
+      const cx = hx - ux * 6, cy = hy - uy * 6, px = -uy, py = ux; seg(cx + px * 12, cy + py * 12, cx - px * 12, cy - py * 12, INK, 4.5); }
     hands.push([hx, hy]);
   });
   // props in the right hand
@@ -243,7 +250,7 @@ function mii(o) {
   if (o.prop === 'clip') { ctx.save(); ctx.translate(rx + 4, ry + 22); ctx.rotate(-.12); rrect(-22, -30, 44, 58, 4); path('#a7794a', INK, 3); rrect(-18, -24, 36, 48, 2); path('#ffffff', null, 0);
     for (let k = 0; k < 4; k++) seg(-12, -14 + k * 10, 12, -14 + k * 10, 'rgba(43,33,24,.35)', 2); rrect(-9, -34, 18, 9, 3); path('#c9ccd2', INK, 2); ctx.restore(); }
   if (o.prop === 'spatula') { seg(rx, ry, rx + 30, ry - 60, INK, 9); seg(rx, ry, rx + 30, ry - 60, '#5a3a22', 5); ctx.save(); ctx.translate(rx + 34, ry - 72); ctx.rotate(.45); rrect(-16, -14, 32, 26, 4); path('#c9ccd2', INK, 3); ctx.restore(); }
-  for (const [hx, hy] of hands) { if (o.sling && hx === -30) continue; ball(hx, hy, 12.5, sk, 3.2, .3, -.3); }
+  for (const [hx, hy] of hands) { if (o.sling && hx === -30) continue; ball(hx, hy, 14.5, sk, 3.4, .3, -.3); }
   // head
   ctx.save(); if (o.tilt) { ctx.translate(0, -270); ctx.rotate(o.tilt); ctx.translate(0, 270); }
   rrect(-12, -284, 24, 22, 6); path(shade(sk, -.22), INK, 3);
