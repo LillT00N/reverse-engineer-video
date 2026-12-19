@@ -1,0 +1,557 @@
+{
+ "duration": 38.295,
+ "lines": [
+  {
+   "id": "s1",
+   "start": 0.15,
+   "end": 3.192,
+   "text": "What if the entire internet shut down for one whole week?",
+   "words": [
+    {
+     "w": "What",
+     "start": 0.15,
+     "end": 0.25
+    },
+    {
+     "w": "if",
+     "start": 0.25,
+     "end": 0.33
+    },
+    {
+     "w": "the",
+     "start": 0.33,
+     "end": 0.49
+    },
+    {
+     "w": "entire",
+     "start": 0.49,
+     "end": 0.79
+    },
+    {
+     "w": "internet",
+     "start": 0.79,
+     "end": 1.33
+    },
+    {
+     "w": "shut",
+     "start": 1.33,
+     "end": 1.69
+    },
+    {
+     "w": "down",
+     "start": 1.69,
+     "end": 2.01
+    },
+    {
+     "w": "for",
+     "start": 2.01,
+     "end": 2.27
+    },
+    {
+     "w": "one",
+     "start": 2.27,
+     "end": 2.45
+    },
+    {
+     "w": "whole",
+     "start": 2.45,
+     "end": 2.69
+    },
+    {
+     "w": "week?",
+     "start": 2.69,
+     "end": 2.97
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "start": 3.542,
+   "end": 7.103,
+   "text": "No videos. No email. No TikTok. Starting right now.",
+   "words": [
+    {
+     "w": "No",
+     "start": 3.542,
+     "end": 3.662
+    },
+    {
+     "w": "videos.",
+     "start": 3.662,
+     "end": 3.922
+    },
+    {
+     "w": "No",
+     "start": 4.302,
+     "end": 4.402
+    },
+    {
+     "w": "email.",
+     "start": 4.402,
+     "end": 4.662
+    },
+    {
+     "w": "No",
+     "start": 5.222,
+     "end": 5.362
+    },
+    {
+     "w": "TikTok.",
+     "start": 5.362,
+     "end": 5.902
+    },
+    {
+     "w": "Starting",
+     "start": 5.902,
+     "end": 6.222
+    },
+    {
+     "w": "right",
+     "start": 6.222,
+     "end": 6.642
+    },
+    {
+     "w": "now.",
+     "start": 6.642,
+     "end": 6.942
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "start": 7.403,
+   "end": 11.485,
+   "text": "Day one. The office goes crazy. Nobody can send a single email.",
+   "words": [
+    {
+     "w": "Day",
+     "start": 7.403,
+     "end": 7.503
+    },
+    {
+     "w": "one.",
+     "start": 7.503,
+     "end": 7.763
+    },
+    {
+     "w": "The",
+     "start": 8.023,
+     "end": 8.123
+    },
+    {
+     "w": "office",
+     "start": 8.123,
+     "end": 8.383
+    },
+    {
+     "w": "goes",
+     "start": 8.383,
+     "end": 8.663
+    },
+    {
+     "w": "crazy.",
+     "start": 8.663,
+     "end": 8.923
+    },
+    {
+     "w": "Nobody",
+     "start": 9.843,
+     "end": 9.863
+    },
+    {
+     "w": "can",
+     "start": 9.863,
+     "end": 10.203
+    },
+    {
+     "w": "send",
+     "start": 10.203,
+     "end": 10.463
+    },
+    {
+     "w": "a",
+     "start": 10.463,
+     "end": 10.603
+    },
+    {
+     "w": "single",
+     "start": 10.603,
+     "end": 10.783
+    },
+    {
+     "w": "email.",
+     "start": 10.783,
+     "end": 11.203
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "start": 11.785,
+   "end": 15.047,
+   "text": "Stores can't take cards. Suddenly, cash is king again.",
+   "words": [
+    {
+     "w": "Stores",
+     "start": 11.785,
+     "end": 12.025
+    },
+    {
+     "w": "can't",
+     "start": 12.025,
+     "end": 12.425
+    },
+    {
+     "w": "take",
+     "start": 12.425,
+     "end": 12.585
+    },
+    {
+     "w": "cards.",
+     "start": 12.585,
+     "end": 12.925
+    },
+    {
+     "w": "Suddenly,",
+     "start": 13.705,
+     "end": 13.785
+    },
+    {
+     "w": "cash",
+     "start": 13.785,
+     "end": 14.045
+    },
+    {
+     "w": "is",
+     "start": 14.045,
+     "end": 14.345
+    },
+    {
+     "w": "king",
+     "start": 14.345,
+     "end": 14.545
+    },
+    {
+     "w": "again.",
+     "start": 14.545,
+     "end": 14.865
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "start": 15.347,
+   "end": 18.957,
+   "text": "Hospitals go back to paper charts and screeching fax machines.",
+   "words": [
+    {
+     "w": "Hospitals",
+     "start": 15.347,
+     "end": 15.827
+    },
+    {
+     "w": "go",
+     "start": 15.827,
+     "end": 16.027
+    },
+    {
+     "w": "back",
+     "start": 16.027,
+     "end": 16.287
+    },
+    {
+     "w": "to",
+     "start": 16.287,
+     "end": 16.467
+    },
+    {
+     "w": "paper",
+     "start": 16.467,
+     "end": 16.647
+    },
+    {
+     "w": "charts",
+     "start": 16.647,
+     "end": 17.007
+    },
+    {
+     "w": "and",
+     "start": 17.007,
+     "end": 17.567
+    },
+    {
+     "w": "screeching",
+     "start": 17.567,
+     "end": 18.067
+    },
+    {
+     "w": "fax",
+     "start": 18.067,
+     "end": 18.267
+    },
+    {
+     "w": "machines.",
+     "start": 18.267,
+     "end": 18.747
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "start": 19.257,
+   "end": 22.216,
+   "text": "The army switches to radios and big paper maps.",
+   "words": [
+    {
+     "w": "The",
+     "start": 19.257,
+     "end": 19.337
+    },
+    {
+     "w": "army",
+     "start": 19.337,
+     "end": 19.577
+    },
+    {
+     "w": "switches",
+     "start": 19.577,
+     "end": 19.917
+    },
+    {
+     "w": "to",
+     "start": 19.917,
+     "end": 20.237
+    },
+    {
+     "w": "radios",
+     "start": 20.237,
+     "end": 20.657
+    },
+    {
+     "w": "and",
+     "start": 20.657,
+     "end": 21.097
+    },
+    {
+     "w": "big",
+     "start": 21.097,
+     "end": 21.297
+    },
+    {
+     "w": "paper",
+     "start": 21.297,
+     "end": 21.617
+    },
+    {
+     "w": "maps.",
+     "start": 21.617,
+     "end": 21.877
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "start": 22.516,
+   "end": 27.185,
+   "text": "Day three. Something weird happens. People start talking to each other, in person.",
+   "words": [
+    {
+     "w": "Day",
+     "start": 22.516,
+     "end": 22.636
+    },
+    {
+     "w": "three.",
+     "start": 22.636,
+     "end": 22.936
+    },
+    {
+     "w": "Something",
+     "start": 23.356,
+     "end": 23.596
+    },
+    {
+     "w": "weird",
+     "start": 23.596,
+     "end": 23.916
+    },
+    {
+     "w": "happens.",
+     "start": 23.916,
+     "end": 24.336
+    },
+    {
+     "w": "People",
+     "start": 25.216,
+     "end": 25.216
+    },
+    {
+     "w": "start",
+     "start": 25.216,
+     "end": 25.516
+    },
+    {
+     "w": "talking",
+     "start": 25.516,
+     "end": 25.896
+    },
+    {
+     "w": "to",
+     "start": 25.896,
+     "end": 26.116
+    },
+    {
+     "w": "each",
+     "start": 26.116,
+     "end": 26.256
+    },
+    {
+     "w": "other,",
+     "start": 26.256,
+     "end": 26.496
+    },
+    {
+     "w": "in",
+     "start": 26.496,
+     "end": 26.656
+    },
+    {
+     "w": "person.",
+     "start": 26.656,
+     "end": 26.876
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "start": 27.535,
+   "end": 32.515,
+   "text": "Day seven. The internet comes back, and every phone explodes with notifications.",
+   "words": [
+    {
+     "w": "Day",
+     "start": 27.535,
+     "end": 27.635
+    },
+    {
+     "w": "seven.",
+     "start": 27.635,
+     "end": 28.035
+    },
+    {
+     "w": "The",
+     "start": 28.575,
+     "end": 28.655
+    },
+    {
+     "w": "internet",
+     "start": 28.655,
+     "end": 28.935
+    },
+    {
+     "w": "comes",
+     "start": 28.935,
+     "end": 29.335
+    },
+    {
+     "w": "back,",
+     "start": 29.335,
+     "end": 29.695
+    },
+    {
+     "w": "and",
+     "start": 29.695,
+     "end": 30.015
+    },
+    {
+     "w": "every",
+     "start": 30.015,
+     "end": 30.255
+    },
+    {
+     "w": "phone",
+     "start": 30.255,
+     "end": 30.615
+    },
+    {
+     "w": "explodes",
+     "start": 30.615,
+     "end": 31.175
+    },
+    {
+     "w": "with",
+     "start": 31.175,
+     "end": 31.495
+    },
+    {
+     "w": "notifications.",
+     "start": 31.495,
+     "end": 31.815
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "start": 32.865,
+   "end": 36.095,
+   "text": "Could you survive a week offline? Tell me in the comments.",
+   "words": [
+    {
+     "w": "Could",
+     "start": 32.865,
+     "end": 32.985
+    },
+    {
+     "w": "you",
+     "start": 32.985,
+     "end": 33.085
+    },
+    {
+     "w": "survive",
+     "start": 33.085,
+     "end": 33.385
+    },
+    {
+     "w": "a",
+     "start": 33.385,
+     "end": 33.745
+    },
+    {
+     "w": "week",
+     "start": 33.745,
+     "end": 33.945
+    },
+    {
+     "w": "offline?",
+     "start": 33.945,
+     "end": 34.265
+    },
+    {
+     "w": "Tell",
+     "start": 35.105,
+     "end": 35.105
+    },
+    {
+     "w": "me",
+     "start": 35.105,
+     "end": 35.285
+    },
+    {
+     "w": "in",
+     "start": 35.285,
+     "end": 35.385
+    },
+    {
+     "w": "the",
+     "start": 35.385,
+     "end": 35.465
+    },
+    {
+     "w": "comments.",
+     "start": 35.465,
+     "end": 35.805
+    }
+   ]
+  }
+ ]
+}
