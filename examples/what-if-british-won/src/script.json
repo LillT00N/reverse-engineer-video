@@ -1,0 +1,13 @@
+{"lead": 0.15, "tail": 2.2, "voice": "am_michael", "speed": 1.12, "lines": [
+ {"id": "s1", "text": "What if the British had won the American Revolution?", "gap": 0.35},
+ {"id": "s2", "text": "It all turns on one battle. Saratoga, seventeen seventy-seven.", "cap": "It all turns on one battle. Saratoga, 1777.", "gap": 0.25},
+ {"id": "s3", "text": "In our world, the British army got trapped there, and surrendered.", "gap": 0.25},
+ {"id": "s4", "text": "But what if General Burgoyne breaks out, and wins?", "gap": 0.35},
+ {"id": "s5", "text": "Then France never joins the war. No French ships. No French guns.", "gap": 0.3},
+ {"id": "s6", "text": "Washington's army freezes at Valley Forge, and by spring, it falls apart.", "gap": 0.3},
+ {"id": "s7", "text": "The rebel leaders are shipped to London, to stand trial for treason.", "gap": 0.35},
+ {"id": "s8", "text": "America stays British, and the move west stalls. The Crown had promised that land to Native nations.", "gap": 0.35},
+ {"id": "s9", "text": "In eighteen thirty-three, Britain bans slavery across its empire. Thirty-two years before the U.S. did.", "cap": "In 1833, Britain bans slavery across its empire. 32 years before the U.S. did.", "gap": 0.35},
+ {"id": "s10", "text": "Today, there's no United States. Just British America, with the King on the money.", "gap": 0.4},
+ {"id": "s11", "text": "Better, or worse? Tell me in the comments.", "gap": 0.0}
+]}

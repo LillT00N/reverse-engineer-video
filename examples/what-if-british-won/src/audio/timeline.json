@@ -1,0 +1,723 @@
+{
+ "duration": 50.791,
+ "lines": [
+  {
+   "id": "s1",
+   "start": 0.15,
+   "end": 2.738,
+   "text": "What if the British had won the American Revolution?",
+   "words": [
+    {
+     "w": "What",
+     "start": 0.15,
+     "end": 0.25
+    },
+    {
+     "w": "if",
+     "start": 0.25,
+     "end": 0.35
+    },
+    {
+     "w": "the",
+     "start": 0.35,
+     "end": 0.51
+    },
+    {
+     "w": "British",
+     "start": 0.51,
+     "end": 0.81
+    },
+    {
+     "w": "had",
+     "start": 0.81,
+     "end": 1.13
+    },
+    {
+     "w": "won",
+     "start": 1.13,
+     "end": 1.35
+    },
+    {
+     "w": "the",
+     "start": 1.35,
+     "end": 1.53
+    },
+    {
+     "w": "American",
+     "start": 1.53,
+     "end": 1.99
+    },
+    {
+     "w": "Revolution?",
+     "start": 1.99,
+     "end": 2.35
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "start": 3.088,
+   "end": 7.383,
+   "text": "It all turns on one battle. Saratoga, 1777.",
+   "words": [
+    {
+     "w": "It",
+     "start": 3.088,
+     "end": 3.168
+    },
+    {
+     "w": "all",
+     "start": 3.168,
+     "end": 3.368
+    },
+    {
+     "w": "turns",
+     "start": 3.368,
+     "end": 3.688
+    },
+    {
+     "w": "on",
+     "start": 3.688,
+     "end": 3.948
+    },
+    {
+     "w": "one",
+     "start": 3.948,
+     "end": 4.088
+    },
+    {
+     "w": "battle.",
+     "start": 4.088,
+     "end": 4.468
+    },
+    {
+     "w": "Saratoga,",
+     "start": 5.108,
+     "end": 5.588
+    },
+    {
+     "w": "1777.",
+     "start": 5.588,
+     "end": 6.868
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "start": 7.633,
+   "end": 10.949,
+   "text": "In our world, the British army got trapped there, and surrendered.",
+   "words": [
+    {
+     "w": "In",
+     "start": 7.633,
+     "end": 7.713
+    },
+    {
+     "w": "our",
+     "start": 7.713,
+     "end": 7.813
+    },
+    {
+     "w": "world,",
+     "start": 7.813,
+     "end": 8.213
+    },
+    {
+     "w": "the",
+     "start": 8.473,
+     "end": 8.553
+    },
+    {
+     "w": "British",
+     "start": 8.553,
+     "end": 8.753
+    },
+    {
+     "w": "army",
+     "start": 8.753,
+     "end": 9.113
+    },
+    {
+     "w": "got",
+     "start": 9.113,
+     "end": 9.373
+    },
+    {
+     "w": "trapped",
+     "start": 9.373,
+     "end": 9.633
+    },
+    {
+     "w": "there,",
+     "start": 9.633,
+     "end": 9.953
+    },
+    {
+     "w": "and",
+     "start": 9.953,
+     "end": 10.273
+    },
+    {
+     "w": "surrendered.",
+     "start": 10.273,
+     "end": 10.613
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "start": 11.199,
+   "end": 13.74,
+   "text": "But what if General Burgoyne breaks out, and wins?",
+   "words": [
+    {
+     "w": "But",
+     "start": 11.199,
+     "end": 11.279
+    },
+    {
+     "w": "what",
+     "start": 11.279,
+     "end": 11.419
+    },
+    {
+     "w": "if",
+     "start": 11.419,
+     "end": 11.539
+    },
+    {
+     "w": "General",
+     "start": 11.539,
+     "end": 11.859
+    },
+    {
+     "w": "Burgoyne",
+     "start": 11.859,
+     "end": 12.479
+    },
+    {
+     "w": "breaks",
+     "start": 12.479,
+     "end": 12.679
+    },
+    {
+     "w": "out,",
+     "start": 12.679,
+     "end": 12.959
+    },
+    {
+     "w": "and",
+     "start": 12.959,
+     "end": 13.159
+    },
+    {
+     "w": "wins?",
+     "start": 13.159,
+     "end": 13.359
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "start": 14.09,
+   "end": 18.397,
+   "text": "Then France never joins the war. No French ships. No French guns.",
+   "words": [
+    {
+     "w": "Then",
+     "start": 14.09,
+     "end": 14.23
+    },
+    {
+     "w": "France",
+     "start": 14.23,
+     "end": 14.41
+    },
+    {
+     "w": "never",
+     "start": 14.41,
+     "end": 14.81
+    },
+    {
+     "w": "joins",
+     "start": 14.81,
+     "end": 15.05
+    },
+    {
+     "w": "the",
+     "start": 15.05,
+     "end": 15.41
+    },
+    {
+     "w": "war.",
+     "start": 15.41,
+     "end": 15.69
+    },
+    {
+     "w": "No",
+     "start": 16.33,
+     "end": 16.33
+    },
+    {
+     "w": "French",
+     "start": 16.33,
+     "end": 16.61
+    },
+    {
+     "w": "ships.",
+     "start": 16.61,
+     "end": 17.01
+    },
+    {
+     "w": "No",
+     "start": 17.27,
+     "end": 17.43
+    },
+    {
+     "w": "French",
+     "start": 17.43,
+     "end": 17.73
+    },
+    {
+     "w": "guns.",
+     "start": 17.73,
+     "end": 18.05
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "start": 18.697,
+   "end": 23.109,
+   "text": "Washington's army freezes at Valley Forge, and by spring, it falls apart.",
+   "words": [
+    {
+     "w": "Washington's",
+     "start": 18.697,
+     "end": 19.317
+    },
+    {
+     "w": "army",
+     "start": 19.317,
+     "end": 19.617
+    },
+    {
+     "w": "freezes",
+     "start": 19.617,
+     "end": 19.897
+    },
+    {
+     "w": "at",
+     "start": 19.897,
+     "end": 20.277
+    },
+    {
+     "w": "Valley",
+     "start": 20.277,
+     "end": 20.437
+    },
+    {
+     "w": "Forge,",
+     "start": 20.437,
+     "end": 20.857
+    },
+    {
+     "w": "and",
+     "start": 21.437,
+     "end": 21.537
+    },
+    {
+     "w": "by",
+     "start": 21.537,
+     "end": 21.677
+    },
+    {
+     "w": "spring,",
+     "start": 21.677,
+     "end": 21.977
+    },
+    {
+     "w": "it",
+     "start": 21.977,
+     "end": 22.317
+    },
+    {
+     "w": "falls",
+     "start": 22.317,
+     "end": 22.537
+    },
+    {
+     "w": "apart.",
+     "start": 22.537,
+     "end": 22.897
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "start": 23.409,
+   "end": 27.241,
+   "text": "The rebel leaders are shipped to London, to stand trial for treason.",
+   "words": [
+    {
+     "w": "The",
+     "start": 23.409,
+     "end": 23.489
+    },
+    {
+     "w": "rebel",
+     "start": 23.489,
+     "end": 23.669
+    },
+    {
+     "w": "leaders",
+     "start": 23.669,
+     "end": 24.029
+    },
+    {
+     "w": "are",
+     "start": 24.029,
+     "end": 24.349
+    },
+    {
+     "w": "shipped",
+     "start": 24.349,
+     "end": 24.589
+    },
+    {
+     "w": "to",
+     "start": 24.589,
+     "end": 24.829
+    },
+    {
+     "w": "London,",
+     "start": 24.829,
+     "end": 25.129
+    },
+    {
+     "w": "to",
+     "start": 25.129,
+     "end": 25.669
+    },
+    {
+     "w": "stand",
+     "start": 25.669,
+     "end": 25.889
+    },
+    {
+     "w": "trial",
+     "start": 25.889,
+     "end": 26.289
+    },
+    {
+     "w": "for",
+     "start": 26.289,
+     "end": 26.649
+    },
+    {
+     "w": "treason.",
+     "start": 26.649,
+     "end": 26.909
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "start": 27.591,
+   "end": 33.805,
+   "text": "America stays British, and the move west stalls. The Crown had promised that land to Native nations.",
+   "words": [
+    {
+     "w": "America",
+     "start": 27.591,
+     "end": 27.911
+    },
+    {
+     "w": "stays",
+     "start": 27.911,
+     "end": 28.271
+    },
+    {
+     "w": "British,",
+     "start": 28.271,
+     "end": 28.731
+    },
+    {
+     "w": "and",
+     "start": 28.731,
+     "end": 29.271
+    },
+    {
+     "w": "the",
+     "start": 29.271,
+     "end": 29.371
+    },
+    {
+     "w": "move",
+     "start": 29.371,
+     "end": 29.531
+    },
+    {
+     "w": "west",
+     "start": 29.531,
+     "end": 29.871
+    },
+    {
+     "w": "stalls.",
+     "start": 29.871,
+     "end": 30.251
+    },
+    {
+     "w": "The",
+     "start": 31.031,
+     "end": 31.091
+    },
+    {
+     "w": "Crown",
+     "start": 31.091,
+     "end": 31.311
+    },
+    {
+     "w": "had",
+     "start": 31.311,
+     "end": 31.631
+    },
+    {
+     "w": "promised",
+     "start": 31.631,
+     "end": 31.971
+    },
+    {
+     "w": "that",
+     "start": 31.971,
+     "end": 32.251
+    },
+    {
+     "w": "land",
+     "start": 32.251,
+     "end": 32.491
+    },
+    {
+     "w": "to",
+     "start": 32.491,
+     "end": 32.791
+    },
+    {
+     "w": "Native",
+     "start": 32.791,
+     "end": 32.991
+    },
+    {
+     "w": "nations.",
+     "start": 32.991,
+     "end": 33.371
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "start": 34.155,
+   "end": 40.798,
+   "text": "In 1833, Britain bans slavery across its empire. 32 years before the U.S. did.",
+   "words": [
+    {
+     "w": "In",
+     "start": 34.155,
+     "end": 34.431
+    },
+    {
+     "w": "1833,",
+     "start": 34.431,
+     "end": 34.914
+    },
+    {
+     "w": "Britain",
+     "start": 34.914,
+     "end": 35.536
+    },
+    {
+     "w": "bans",
+     "start": 35.536,
+     "end": 35.95
+    },
+    {
+     "w": "slavery",
+     "start": 35.95,
+     "end": 36.571
+    },
+    {
+     "w": "across",
+     "start": 36.571,
+     "end": 37.123
+    },
+    {
+     "w": "its",
+     "start": 37.123,
+     "end": 37.468
+    },
+    {
+     "w": "empire.",
+     "start": 37.468,
+     "end": 38.09
+    },
+    {
+     "w": "32",
+     "start": 38.09,
+     "end": 38.366
+    },
+    {
+     "w": "years",
+     "start": 38.366,
+     "end": 38.849
+    },
+    {
+     "w": "before",
+     "start": 38.849,
+     "end": 39.401
+    },
+    {
+     "w": "the",
+     "start": 39.401,
+     "end": 39.746
+    },
+    {
+     "w": "U.S.",
+     "start": 39.746,
+     "end": 40.161
+    },
+    {
+     "w": "did.",
+     "start": 40.161,
+     "end": 40.575
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "start": 41.148,
+   "end": 45.894,
+   "text": "Today, there's no United States. Just British America, with the King on the money.",
+   "words": [
+    {
+     "w": "Today,",
+     "start": 41.148,
+     "end": 41.368
+    },
+    {
+     "w": "there's",
+     "start": 41.368,
+     "end": 41.788
+    },
+    {
+     "w": "no",
+     "start": 41.788,
+     "end": 41.968
+    },
+    {
+     "w": "United",
+     "start": 41.968,
+     "end": 42.328
+    },
+    {
+     "w": "States.",
+     "start": 42.328,
+     "end": 42.788
+    },
+    {
+     "w": "Just",
+     "start": 43.488,
+     "end": 43.628
+    },
+    {
+     "w": "British",
+     "start": 43.628,
+     "end": 43.908
+    },
+    {
+     "w": "America,",
+     "start": 43.908,
+     "end": 44.528
+    },
+    {
+     "w": "with",
+     "start": 44.528,
+     "end": 44.848
+    },
+    {
+     "w": "the",
+     "start": 44.848,
+     "end": 44.988
+    },
+    {
+     "w": "King",
+     "start": 44.988,
+     "end": 45.208
+    },
+    {
+     "w": "on",
+     "start": 45.208,
+     "end": 45.428
+    },
+    {
+     "w": "the",
+     "start": 45.428,
+     "end": 45.548
+    },
+    {
+     "w": "money.",
+     "start": 45.548,
+     "end": 45.728
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "start": 46.294,
+   "end": 48.591,
+   "text": "Better, or worse? Tell me in the comments.",
+   "words": [
+    {
+     "w": "Better,",
+     "start": 46.294,
+     "end": 46.514
+    },
+    {
+     "w": "or",
+     "start": 46.514,
+     "end": 46.754
+    },
+    {
+     "w": "worse?",
+     "start": 46.754,
+     "end": 47.074
+    },
+    {
+     "w": "Tell",
+     "start": 47.534,
+     "end": 47.634
+    },
+    {
+     "w": "me",
+     "start": 47.634,
+     "end": 47.774
+    },
+    {
+     "w": "in",
+     "start": 47.774,
+     "end": 47.874
+    },
+    {
+     "w": "the",
+     "start": 47.874,
+     "end": 47.954
+    },
+    {
+     "w": "comments.",
+     "start": 47.954,
+     "end": 48.194
+    }
+   ]
+  }
+ ]
+}
