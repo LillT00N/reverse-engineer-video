@@ -1,0 +1,670 @@
+{
+ "duration": 42.529,
+ "lines": [
+  {
+   "id": "s1",
+   "start": 0.15,
+   "end": 2.955,
+   "text": "What if you got faster with every single step you took?",
+   "words": [
+    {
+     "w": "What",
+     "start": 0.15,
+     "end": 0.25
+    },
+    {
+     "w": "if",
+     "start": 0.25,
+     "end": 0.31
+    },
+    {
+     "w": "you",
+     "start": 0.31,
+     "end": 0.43
+    },
+    {
+     "w": "got",
+     "start": 0.43,
+     "end": 0.59
+    },
+    {
+     "w": "faster",
+     "start": 0.59,
+     "end": 1.01
+    },
+    {
+     "w": "with",
+     "start": 1.01,
+     "end": 1.31
+    },
+    {
+     "w": "every",
+     "start": 1.31,
+     "end": 1.61
+    },
+    {
+     "w": "single",
+     "start": 1.61,
+     "end": 1.97
+    },
+    {
+     "w": "step",
+     "start": 1.97,
+     "end": 2.35
+    },
+    {
+     "w": "you",
+     "start": 2.35,
+     "end": 2.53
+    },
+    {
+     "w": "took?",
+     "start": 2.53,
+     "end": 2.73
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "start": 3.305,
+   "end": 7.988,
+   "text": "Here's the rule. Every step adds 1 mile per hour. And you can't stop walking.",
+   "words": [
+    {
+     "w": "Here's",
+     "start": 3.305,
+     "end": 3.525
+    },
+    {
+     "w": "the",
+     "start": 3.525,
+     "end": 3.645
+    },
+    {
+     "w": "rule.",
+     "start": 3.645,
+     "end": 3.905
+    },
+    {
+     "w": "Every",
+     "start": 4.585,
+     "end": 4.585
+    },
+    {
+     "w": "step",
+     "start": 4.585,
+     "end": 4.965
+    },
+    {
+     "w": "adds",
+     "start": 4.965,
+     "end": 5.205
+    },
+    {
+     "w": "1",
+     "start": 5.205,
+     "end": 5.485
+    },
+    {
+     "w": "mile",
+     "start": 5.485,
+     "end": 5.765
+    },
+    {
+     "w": "per",
+     "start": 5.765,
+     "end": 5.985
+    },
+    {
+     "w": "hour.",
+     "start": 5.985,
+     "end": 6.365
+    },
+    {
+     "w": "And",
+     "start": 6.365,
+     "end": 6.765
+    },
+    {
+     "w": "you",
+     "start": 6.765,
+     "end": 6.845
+    },
+    {
+     "w": "can't",
+     "start": 6.845,
+     "end": 7.145
+    },
+    {
+     "w": "stop",
+     "start": 7.145,
+     "end": 7.405
+    },
+    {
+     "w": "walking.",
+     "start": 7.405,
+     "end": 7.765
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "start": 8.288,
+   "end": 11.637,
+   "text": "Step 10. You jog right past your boss on the way to work.",
+   "words": [
+    {
+     "w": "Step",
+     "start": 8.288,
+     "end": 8.448
+    },
+    {
+     "w": "10.",
+     "start": 8.448,
+     "end": 8.788
+    },
+    {
+     "w": "You",
+     "start": 9.268,
+     "end": 9.268
+    },
+    {
+     "w": "jog",
+     "start": 9.268,
+     "end": 9.468
+    },
+    {
+     "w": "right",
+     "start": 9.468,
+     "end": 9.828
+    },
+    {
+     "w": "past",
+     "start": 9.828,
+     "end": 10.048
+    },
+    {
+     "w": "your",
+     "start": 10.048,
+     "end": 10.288
+    },
+    {
+     "w": "boss",
+     "start": 10.288,
+     "end": 10.488
+    },
+    {
+     "w": "on",
+     "start": 10.488,
+     "end": 10.748
+    },
+    {
+     "w": "the",
+     "start": 10.748,
+     "end": 10.848
+    },
+    {
+     "w": "way",
+     "start": 10.848,
+     "end": 11.008
+    },
+    {
+     "w": "to",
+     "start": 11.008,
+     "end": 11.188
+    },
+    {
+     "w": "work.",
+     "start": 11.188,
+     "end": 11.408
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "start": 11.937,
+   "end": 15.496,
+   "text": "Step 30. You just beat the fastest sprinter who ever lived.",
+   "words": [
+    {
+     "w": "Step",
+     "start": 11.937,
+     "end": 12.097
+    },
+    {
+     "w": "30.",
+     "start": 12.097,
+     "end": 12.477
+    },
+    {
+     "w": "You",
+     "start": 12.937,
+     "end": 13.057
+    },
+    {
+     "w": "just",
+     "start": 13.057,
+     "end": 13.217
+    },
+    {
+     "w": "beat",
+     "start": 13.217,
+     "end": 13.437
+    },
+    {
+     "w": "the",
+     "start": 13.437,
+     "end": 13.657
+    },
+    {
+     "w": "fastest",
+     "start": 13.657,
+     "end": 13.977
+    },
+    {
+     "w": "sprinter",
+     "start": 13.977,
+     "end": 14.537
+    },
+    {
+     "w": "who",
+     "start": 14.537,
+     "end": 14.717
+    },
+    {
+     "w": "ever",
+     "start": 14.717,
+     "end": 14.937
+    },
+    {
+     "w": "lived.",
+     "start": 14.937,
+     "end": 15.217
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "start": 15.796,
+   "end": 19.197,
+   "text": "Step 100. You're passing cars on the highway, on foot.",
+   "words": [
+    {
+     "w": "Step",
+     "start": 15.796,
+     "end": 16.016
+    },
+    {
+     "w": "100.",
+     "start": 16.016,
+     "end": 16.496
+    },
+    {
+     "w": "You're",
+     "start": 17.036,
+     "end": 17.236
+    },
+    {
+     "w": "passing",
+     "start": 17.236,
+     "end": 17.496
+    },
+    {
+     "w": "cars",
+     "start": 17.496,
+     "end": 17.876
+    },
+    {
+     "w": "on",
+     "start": 17.876,
+     "end": 18.176
+    },
+    {
+     "w": "the",
+     "start": 18.176,
+     "end": 18.256
+    },
+    {
+     "w": "highway,",
+     "start": 18.256,
+     "end": 18.556
+    },
+    {
+     "w": "on",
+     "start": 18.556,
+     "end": 18.816
+    },
+    {
+     "w": "foot.",
+     "start": 18.816,
+     "end": 19.076
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "start": 19.497,
+   "end": 23.383,
+   "text": "But here's the problem. The faster you go, the faster you take steps.",
+   "words": [
+    {
+     "w": "But",
+     "start": 19.497,
+     "end": 19.577
+    },
+    {
+     "w": "here's",
+     "start": 19.577,
+     "end": 19.857
+    },
+    {
+     "w": "the",
+     "start": 19.857,
+     "end": 19.957
+    },
+    {
+     "w": "problem.",
+     "start": 19.957,
+     "end": 20.337
+    },
+    {
+     "w": "The",
+     "start": 20.877,
+     "end": 20.957
+    },
+    {
+     "w": "faster",
+     "start": 20.957,
+     "end": 21.217
+    },
+    {
+     "w": "you",
+     "start": 21.217,
+     "end": 21.517
+    },
+    {
+     "w": "go,",
+     "start": 21.517,
+     "end": 21.717
+    },
+    {
+     "w": "the",
+     "start": 21.957,
+     "end": 22.037
+    },
+    {
+     "w": "faster",
+     "start": 22.037,
+     "end": 22.357
+    },
+    {
+     "w": "you",
+     "start": 22.357,
+     "end": 22.577
+    },
+    {
+     "w": "take",
+     "start": 22.577,
+     "end": 22.777
+    },
+    {
+     "w": "steps.",
+     "start": 22.777,
+     "end": 23.137
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "start": 23.683,
+   "end": 27.676,
+   "text": "Step 767. You break the sound barrier. Ka-boom.",
+   "words": [
+    {
+     "w": "Step",
+     "start": 23.683,
+     "end": 23.863
+    },
+    {
+     "w": "767.",
+     "start": 23.863,
+     "end": 24.743
+    },
+    {
+     "w": "You",
+     "start": 25.383,
+     "end": 25.563
+    },
+    {
+     "w": "break",
+     "start": 25.563,
+     "end": 25.723
+    },
+    {
+     "w": "the",
+     "start": 25.723,
+     "end": 25.923
+    },
+    {
+     "w": "sound",
+     "start": 25.923,
+     "end": 26.143
+    },
+    {
+     "w": "barrier.",
+     "start": 26.143,
+     "end": 26.543
+    },
+    {
+     "w": "Ka-boom.",
+     "start": 27.163,
+     "end": 27.443
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "start": 28.026,
+   "end": 32.596,
+   "text": "Your doctor says 10,000 steps a day is healthy. You did it in under a minute.",
+   "words": [
+    {
+     "w": "Your",
+     "start": 28.026,
+     "end": 28.311
+    },
+    {
+     "w": "doctor",
+     "start": 28.311,
+     "end": 28.691
+    },
+    {
+     "w": "says",
+     "start": 28.691,
+     "end": 28.975
+    },
+    {
+     "w": "10,000",
+     "start": 28.975,
+     "end": 29.355
+    },
+    {
+     "w": "steps",
+     "start": 29.355,
+     "end": 29.687
+    },
+    {
+     "w": "a",
+     "start": 29.687,
+     "end": 29.829
+    },
+    {
+     "w": "day",
+     "start": 29.829,
+     "end": 30.067
+    },
+    {
+     "w": "is",
+     "start": 30.067,
+     "end": 30.256
+    },
+    {
+     "w": "healthy.",
+     "start": 30.256,
+     "end": 30.731
+    },
+    {
+     "w": "You",
+     "start": 30.731,
+     "end": 30.968
+    },
+    {
+     "w": "did",
+     "start": 30.968,
+     "end": 31.205
+    },
+    {
+     "w": "it",
+     "start": 31.205,
+     "end": 31.395
+    },
+    {
+     "w": "in",
+     "start": 31.395,
+     "end": 31.585
+    },
+    {
+     "w": "under",
+     "start": 31.585,
+     "end": 31.917
+    },
+    {
+     "w": "a",
+     "start": 31.917,
+     "end": 32.059
+    },
+    {
+     "w": "minute.",
+     "start": 32.059,
+     "end": 32.486
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "start": 32.946,
+   "end": 37.467,
+   "text": "Step 25,000. Escape velocity. You walk right off the Earth.",
+   "words": [
+    {
+     "w": "Step",
+     "start": 32.946,
+     "end": 33.315
+    },
+    {
+     "w": "25,000.",
+     "start": 33.315,
+     "end": 33.868
+    },
+    {
+     "w": "Escape",
+     "start": 33.868,
+     "end": 34.359
+    },
+    {
+     "w": "velocity.",
+     "start": 34.359,
+     "end": 35.035
+    },
+    {
+     "w": "You",
+     "start": 35.035,
+     "end": 35.342
+    },
+    {
+     "w": "walk",
+     "start": 35.342,
+     "end": 35.71
+    },
+    {
+     "w": "right",
+     "start": 35.71,
+     "end": 36.14
+    },
+    {
+     "w": "off",
+     "start": 36.14,
+     "end": 36.448
+    },
+    {
+     "w": "the",
+     "start": 36.448,
+     "end": 36.755
+    },
+    {
+     "w": "Earth.",
+     "start": 36.755,
+     "end": 37.246
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "start": 37.817,
+   "end": 40.329,
+   "text": "Would you want this power? Tell me in the comments.",
+   "words": [
+    {
+     "w": "Would",
+     "start": 37.817,
+     "end": 37.937
+    },
+    {
+     "w": "you",
+     "start": 37.937,
+     "end": 37.997
+    },
+    {
+     "w": "want",
+     "start": 37.997,
+     "end": 38.237
+    },
+    {
+     "w": "this",
+     "start": 38.237,
+     "end": 38.437
+    },
+    {
+     "w": "power?",
+     "start": 38.437,
+     "end": 38.837
+    },
+    {
+     "w": "Tell",
+     "start": 39.317,
+     "end": 39.337
+    },
+    {
+     "w": "me",
+     "start": 39.337,
+     "end": 39.497
+    },
+    {
+     "w": "in",
+     "start": 39.497,
+     "end": 39.597
+    },
+    {
+     "w": "the",
+     "start": 39.597,
+     "end": 39.677
+    },
+    {
+     "w": "comments.",
+     "start": 39.677,
+     "end": 40.017
+    }
+   ]
+  }
+ ]
+}

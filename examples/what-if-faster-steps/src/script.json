@@ -1,0 +1,12 @@
+{"lead": 0.15, "tail": 2.2, "voice": "am_michael", "speed": 1.12, "lines": [
+ {"id": "s1", "text": "What if you got faster with every single step you took?", "gap": 0.35},
+ {"id": "s2", "text": "Here's the rule. Every step adds one mile per hour. And you can't stop walking.", "cap": "Here's the rule. Every step adds 1 mile per hour. And you can't stop walking.", "gap": 0.3},
+ {"id": "s3", "text": "Step ten. You jog right past your boss on the way to work.", "cap": "Step 10. You jog right past your boss on the way to work.", "gap": 0.3},
+ {"id": "s4", "text": "Step thirty. You just beat the fastest sprinter who ever lived.", "cap": "Step 30. You just beat the fastest sprinter who ever lived.", "gap": 0.3},
+ {"id": "s5", "text": "Step one hundred. You're passing cars on the highway, on foot.", "cap": "Step 100. You're passing cars on the highway, on foot.", "gap": 0.3},
+ {"id": "s6", "text": "But here's the problem. The faster you go, the faster you take steps.", "gap": 0.3},
+ {"id": "s7", "text": "Step seven hundred sixty seven. You break the sound barrier. Ka-boom.", "cap": "Step 767. You break the sound barrier. Ka-boom.", "gap": 0.35},
+ {"id": "s8", "text": "Your doctor says ten thousand steps a day is healthy. You did it in under a minute.", "cap": "Your doctor says 10,000 steps a day is healthy. You did it in under a minute.", "gap": 0.35},
+ {"id": "s9", "text": "Step twenty five thousand. Escape velocity. You walk right off the Earth.", "cap": "Step 25,000. Escape velocity. You walk right off the Earth.", "gap": 0.35},
+ {"id": "s10", "text": "Would you want this power? Tell me in the comments.", "gap": 0.0}
+]}
