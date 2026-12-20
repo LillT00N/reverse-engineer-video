@@ -430,7 +430,7 @@ function lamppost(x, y) { seg(x, y, x, y - 300, INK, 14); seg(x, y, x, y - 300, 
 function farSkyline(off, y, seed) { each(off, 150, seed, (x, r) => { const h = 160 + r() * 300, w = 120 + r() * 40; rrect(x, y - h, w, h, 2); path(r() < .5 ? '#a9bcd6' : '#b9c9df', 'rgba(43,33,24,.4)', 3);
   for (let j = 0; j < h / 40 - 1; j++) { ctx.fillStyle = 'rgba(255,255,255,.35)'; ctx.fillRect(x + 14, y - h + 16 + j * 40, w - 28, 10); } }); }
 function bgWalkers(t, off, y, seed, n = 6) { const r = rng(seed); for (let i = 0; i < n; i++) { const p = { ...EXTRA[i % 5], skin: SKINS[Math.floor(r() * 5)] }, dir = r() < .5 ? 1 : -1, sp = 60 + r() * 60, x0 = r() * 1600;
-    const x = mod(x0 + dir * t * sp - off, 1600) - 260; mii({ ...p, x, y: y + r() * 20, s: .42, side: true, pose: 'walk', flip: dir < 0, phase: t * 7 + i, face: 'happy', seed: i }); } }
+    const x = mod(x0 + dir * t * sp - off, 1600) - 260; mii({ ...p, x, y: y + r() * 20, s: .5, side: true, pose: 'walk', flip: dir < 0, phase: t * 7 + i, face: 'happy', seed: i }); } }
 function traffic(t, off, y, seed, n = 3) { const r = rng(seed); for (let i = 0; i < n; i++) { const col = ['#2f62b8', '#e8a33a', '#4b8a4f', '#c8282e', '#e9e9ee'][Math.floor(r() * 5)], sp = 300 + r() * 300, x = mod(r() * 2000 + t * sp - off, 2000) - 400; car(x, y, col, t, .55); } }
 function townBG(off, t, opt = {}) { sky('#8fc6ea', '#e6f1f3', 1060); cloud(mod(200 + t * 15 - off * .03, W + 400) - 200, 300, .8); cloud(mod(760 + t * 10 - off * .02, W + 400) - 200, 420, .6);
   for (let i = 0; i < 3; i++) bird(mod(300 + i * 90 + t * 60 - off * .05, W + 200) - 100, 520 + i * 18 + Math.sin(t * 6 + i) * 8, 1.6);
@@ -496,24 +496,24 @@ function stepCounter(n, x = 860, y = 380) { rrect(x - 160, y - 60, 320, 120, 22)
   ctx.font = '64px Bangers'; ctx.fillStyle = '#7fe08a'; ctx.fillText(Math.floor(n).toLocaleString('en-US'), x, y + 38); ctx.restore(); }
 function suburbOld(off) { sky('#8fc6ea', '#e6f1f3', 860); cloud(mod(200 - off * .05, W + 400) - 200, 330, .8); trees2(off * .35, 790, 120, 21, 34); houses(off * .6, 860, .95, 330, 33); groundScroll('#8fd05a', '#2f7d2a', off, 860);
   rrect(-40, 1120, W + 80, 260, 0); path(vertGrad(1120, 1380, '#d9d6cf', .1, -.15), INK, 5); for (let x = -mod(off, 180) - 180; x < W + 180; x += 180) seg(x, 1120, x - 60, 1380, 'rgba(43,33,24,.3)', 3); }
-function plus1(t) { for (const tk of EV.ticks) { const a = t - tk; if (a < 0 || a > .8) continue; const k = backOut(clamp(a / .15)); ctx.save(); ctx.globalAlpha = 1 - clamp((a - .5) / .3); ctx.translate(760, 700 - a * 160); ctx.scale(k, k); stroked('+1 MPH', 0, 0, 64, 'Bangers', YEL, INK, 12); ctx.restore(); } }
+function plus1(t) { for (const tk of EV.ticks) { const a = t - tk; if (a < 0 || a > .8) continue; const k = backOut(clamp(a / .15)); ctx.save(); ctx.globalAlpha = 1 - clamp((a - .5) / .3); ctx.translate(560, 1040 - a * 160); ctx.scale(k, k); stroked('+1 MPH', 0, 0, 64, 'Bangers', YEL, INK, 12); ctx.restore(); } }
 function carSide(x, y, col) { ctx.save(); ctx.translate(x, y); ctx.beginPath(); ctx.moveTo(-200, -40); ctx.lineTo(-180, -110); ctx.lineTo(-60, -116); ctx.lineTo(-10, -190); ctx.lineTo(130, -190); ctx.lineTo(190, -110); ctx.lineTo(210, -100); ctx.lineTo(210, -40); ctx.closePath(); path(vertGrad(-190, -40, col, .3, -.25), INK, 6);
   ctx.beginPath(); ctx.moveTo(0, -176); ctx.lineTo(120, -176); ctx.lineTo(166, -116); ctx.lineTo(-40, -116); ctx.closePath(); path('rgba(191,224,242,.55)', INK, 4); for (const wx of [-120, 130]) { ball(wx, -30, 42, '#34343c', 6, .25, -.3); circ(wx, -30, 15, '#c9ccd2', INK, 4); } ctx.restore(); }
 function sceneIntro(t, t0, t1) {
   townBG(0, t); const lt = q12(t), st = M('s1:step');
   stepCounter(t > st ? 1 : 0);
-  G('CEO', C('CEO', { x: 460, y: 1380, s: 1.5, pose: t > st ? 'walk' : 'stand', phase: lt * 6, face: t > st ? 'shock' : 'neutral', look: .6 }), lt);
-  if (t > st) { const k = clamp((t - st) / .4); ctx.save(); ctx.globalAlpha = k * (.6 + .4 * Math.sin(t * 20)); const g = ctx.createRadialGradient(460, 1370, 10, 460, 1370, 140); g.addColorStop(0, 'rgba(255,230,120,.9)'); g.addColorStop(1, 'rgba(255,200,60,0)'); ctx.fillStyle = g; ctx.fillRect(300, 1230, 320, 280); ctx.restore(); }
+  G('CEO', C('CEO', { x: 460, y: 1330, s: .56, side: t > st, pose: t > st ? 'walk' : 'stand', phase: lt * 6, face: t > st ? 'shock' : 'neutral', look: .6 }), lt);
+  if (t > st) { const k = clamp((t - st) / .4); ctx.save(); ctx.globalAlpha = k * (.6 + .4 * Math.sin(t * 20)); const g = ctx.createRadialGradient(460, 1325, 4, 460, 1325, 60); g.addColorStop(0, 'rgba(255,230,120,.9)'); g.addColorStop(1, 'rgba(255,200,60,0)'); ctx.fillStyle = g; ctx.fillRect(390, 1260, 140, 130); ctx.restore(); }
 }
 function sceneRule(t, t0, t1) {
   const d = t - t0, off = 30 * d * d; townBG(off, t, { seed: 41 }); const lt = q12(t), an = M('s2:and');
   let n = EV.ticks.filter(x => t >= x).length + 1; stepCounter(n);
-  runner('CEO', C('CEO', { ...ME, x: 460, y: 1380, s: 1.5, pose: t > an ? 'run' : 'walk', phase: lt * (t > an ? 14 : 8), face: t > an ? 'shout' : 'neutral' }), lt, t > an ? 2 : 0, 70); plus1(t);
+  runner('CEO', C('CEO', { ...ME, side: true, x: 460, y: 1330, s: .56, pose: t > an ? 'run' : 'walk', phase: lt * (t > an ? 14 : 8), face: t > an ? 'shout' : 'neutral' }), lt, t > an ? 2 : 0, 28); plus1(t);
 }
 function sceneOffice(t, t0, t1) {
   const off = (t - t0) * 600; townBG(off, t, { seed: 55 }); const lt = q12(t); stepCounter(lerp(10, 29, ss(t0, t1, t)));
-  const bx = 820 - (t - t0) * 60; G('BOSS', C('BOSS', { x: bx, y: 1330, s: 1.25, pose: t > M('s3:boss') ? 'point' : 'stand', face: 'angry', look: -1, flip: false }), lt);
-  runner('CEO', C('CEO', { ...ME, x: lerp(120, 1080, ss(t0, t1 + .3, t)), y: 1390, s: 1.45, pose: 'run', phase: lt * 16, face: 'happy' }), lt, 2, 70);
+  const bx = 820 - (t - t0) * 60; G('BOSS', C('BOSS', { x: bx, y: 1300, s: .55, pose: t > M('s3:boss') ? 'point' : 'stand', face: 'angry', look: -1, flip: false }), lt);
+  runner('CEO', C('CEO', { ...ME, x: lerp(120, 1080, ss(t0, t1 + .3, t)), y: 1340, s: .56, pose: 'run', phase: lt * 16, face: 'happy' }), lt, 2, 28);
 }
 function sceneTrack(t, t0, t1) {
   const off = (t - t0) * 1300, lt = q12(t), be = M('s4:beat'); sky('#86bfe8', '#dcecf4');
@@ -522,8 +522,8 @@ function sceneTrack(t, t0, t1) {
   groundScroll('#5aa64b', '#3f8a3a', off * .8, 800); rrect(-40, 960, W + 80, 560, 0); path(vertGrad(960, 1520, '#d25c3c', .12, -.2), INK, 5); for (const y of [1060, 1190, 1320, 1450]) seg(-40, y, W + 40, y, '#f4f1e8', 6);
   stepCounter(lerp(30, 99, ss(t0, t1, t)));
   const sx = 640 - Math.max(0, t - be) * 260 - lerp(0, 80, ss(t0, be, t));
-  G('SPR', { id: 'SPR', coat: '#2f9a8f', cut: 'sweater', pants: '#1f2a3a', shoe: '#ffd23f', hair: '#1a1410', skin: SKINS[3], x: sx, y: 1180, s: 1.05, pose: 'run', phase: lt * 15 + 1, lean: .1, look: 1, face: t > be ? 'shock' : 'angry' }, lt);
-  runner('CEO', C('CEO', { ...ME, x: lerp(160, 720, ss(t0 + .2, be + .9, t)), y: 1390, s: 1.45, pose: 'run', phase: lt * 22, face: 'happy' }), lt, t > be - .4 ? 3 : 0, 80);
+  G('SPR', { id: 'SPR', coat: '#2f9a8f', cut: 'sweater', pants: '#1f2a3a', shoe: '#ffd23f', hair: '#1a1410', skin: SKINS[3], x: sx, y: 1200, s: .62, pose: 'run', phase: lt * 15 + 1, lean: .1, look: 1, face: t > be ? 'shock' : 'angry' }, lt);
+  runner('CEO', C('CEO', { ...ME, x: lerp(160, 720, ss(t0 + .2, be + .9, t)), y: 1340, s: .64, pose: 'run', phase: lt * 22, face: 'happy' }), lt, t > be - .4 ? 3 : 0, 40);
   speedLines(t, 14, ss(be - .3, be + .2, t) * .7, '#ffffff', 11);
 }
 function billboard(x, y, txt, col) { seg(x - 80, y, x - 80, y + 220, INK, 14); seg(x + 80, y, x + 80, y + 220, INK, 14); rrect(x - 170, y - 110, 340, 140, 8); path(vertGrad(y - 110, y + 30, col, .25, -.2), INK, 6);
@@ -538,24 +538,24 @@ function sceneHighway(t, t0, t1) {
   const cx = 580 - Math.max(0, t - pa) * 520 + Math.sin(t * 1.3) * 16;
   car(cx, 1300, '#c8282e', t, 1, () => { mii({ ...CAST.SURG, x: 76, y: -10, s: .42, side: true, pose: 'walk', phase: 0, face: t > pa ? 'shock' : 'neutral', noShadow: true, seed: 1 }); });
   if (POS) { const P = [cx + 70, 1300 - 230]; POS.SURG = { head: P }; }
-  runner('CEO', C('CEO', { ...ME, x: lerp(260, 780, ss(t0, pa + .6, t)), y: 1480, s: 1.3, pose: 'run', phase: lt * 26 }), lt, 3, 70);
+  runner('CEO', C('CEO', { ...ME, x: lerp(260, 780, ss(t0, pa + .6, t)), y: 1430, s: .5, pose: 'run', phase: lt * 26 }), lt, 3, 28);
   speedLines(t, 22, .9, '#ffffff', 13);
 }
 function sceneProblem(t, t0, t1) {
   const off = (t - t0) * 4200 + (t - t0) * (t - t0) * 900, lt = q12(t); townBG(off, t, { seed: 71, lit: true });
   const k = ss(t0, t1, t); stepCounter(400 + (t - t0) * (t - t0) * 30); { ctx.save(); rrect(700, 470, 320, 60, 14); path('rgba(42,42,48,.85)', INK, 4); ctx.font = '40px Bangers'; ctx.textAlign = 'center'; ctx.fillStyle = '#ffd23f'; ctx.fillText(Math.round(lerp(8, 160, k)) + ' STEPS / SEC', 860, 514); ctx.restore(); }
-  runner('CEO', C('CEO', { ...ME, x: 540, y: 1420, s: 1.45, pose: 'run', phase: lt * (30 + k * 60), face: 'shout' }), lt, 5, 55);
-  puffs(470, 1410, t, 12, 520, '#bab6ae', .6, 4); speedLines(t, 26, 1, '#fff6e0', 17);
+  runner('CEO', C('CEO', { ...ME, x: 540, y: 1340, s: .56, pose: 'run', phase: lt * (30 + k * 60), face: 'shout' }), lt, 5, 22);
+  puffs(500, 1335, t, 12, 520, '#bab6ae', .6, 4); speedLines(t, 26, 1, '#fff6e0', 17);
 }
 function sceneBoom(t, t0, t1) {
   const ka = M('s7:ka'), A = t < ka, off = (Math.min(t, ka) - t0) * 5200, lt = q12(t); townBG(off, t, { seed: 63, broken: A ? null : t - ka });
   stepCounter(A ? lerp(600, 767, ss(t0, ka, t)) : 767 + (t - ka) * 400);
-  if (A) { const k = ss(t0 + .5, ka, t); ctx.save(); ctx.globalAlpha = .55 * k; ctx.beginPath(); ctx.moveTo(700, 1180); ctx.quadraticCurveTo(480, 900, 260, 900); ctx.lineTo(260, 1480); ctx.quadraticCurveTo(480, 1460, 700, 1180); const g = ctx.createLinearGradient(700, 0, 260, 0); g.addColorStop(0, '#ffffff'); g.addColorStop(1, 'rgba(255,255,255,0)'); ctx.fillStyle = g; ctx.fill(); ctx.restore();
-    runner('CEO', C('CEO', { ...ME, x: 560, y: 1400, s: 1.45, pose: 'run', phase: lt * 40, face: 'shout' }), lt, 5, 55); speedLines(t, 30, 1, '#ffffff', 19); }
-  else { const a = t - ka; ctx.save(); for (let i = 0; i < 4; i++) { const ai = a - i * .12; if (ai < 0) continue; ctx.globalAlpha = Math.max(0, 1 - ai / 1.1) * .9; ell(560, 1250, 200 + ai * 1500, 120 + ai * 900, null, '#ffffff', 22 - i * 4); } ctx.restore();
-    puffs(560, 1360, t, 10, -600, '#e0d6c4', .7 * (1 - ss(ka, ka + 3, t)), 1.5);
-    const hk = clamp((t - ka) / 1.2); G('GEN', C('GEN', { x: 330, y: 1390, s: 1.35, pose: 'panic', face: 'shock', hat: hk > .05 ? null : 'peak', look: 1 }), lt);
-    if (hk > .05) { ctx.save(); ctx.translate(330 + hk * 500, 760 - Math.sin(hk * Math.PI) * 300); ctx.rotate(hk * 8); ctx.beginPath(); ctx.ellipse(0, 0, 70, 22, 0, 0, 7); path('#5c603a', INK, 4); rrect(-56, 4, 112, 18, 4); path('#3a2a1a', INK, 3); ctx.restore(); } }
+  if (A) { const k = ss(t0 + .5, ka, t); ctx.save(); ctx.globalAlpha = .55 * k; ctx.beginPath(); ctx.moveTo(610, 1230); ctx.quadraticCurveTo(520, 1110, 420, 1110); ctx.lineTo(420, 1360); ctx.quadraticCurveTo(520, 1350, 610, 1230); const g = ctx.createLinearGradient(610, 0, 420, 0); g.addColorStop(0, '#ffffff'); g.addColorStop(1, 'rgba(255,255,255,0)'); ctx.fillStyle = g; ctx.fill(); ctx.restore();
+    runner('CEO', C('CEO', { ...ME, x: 560, y: 1340, s: .56, pose: 'run', phase: lt * 40, face: 'shout' }), lt, 5, 22); speedLines(t, 30, 1, '#ffffff', 19); }
+  else { const a = t - ka; ctx.save(); for (let i = 0; i < 4; i++) { const ai = a - i * .12; if (ai < 0) continue; ctx.globalAlpha = Math.max(0, 1 - ai / 1.1) * .9; ell(560, 1240, 80 + ai * 1500, 50 + ai * 900, null, '#ffffff', 22 - i * 4); } ctx.restore();
+    puffs(560, 1335, t, 10, -600, '#e0d6c4', .7 * (1 - ss(ka, ka + 3, t)), 1.5);
+    const hk = clamp((t - ka) / 1.2); G('GEN', C('GEN', { x: 330, y: 1310, s: .56, pose: 'panic', face: 'shock', hat: hk > .05 ? null : 'peak', look: 1 }), lt);
+    if (hk > .05) { ctx.save(); ctx.translate(330 + hk * 500, 1080 - Math.sin(hk * Math.PI) * 300); ctx.rotate(hk * 8); ctx.scale(.56, .56); ctx.beginPath(); ctx.ellipse(0, 0, 70, 22, 0, 0, 7); path('#5c603a', INK, 4); rrect(-56, 4, 112, 18, 4); path('#3a2a1a', INK, 3); ctx.restore(); } }
 }
 function sceneDoctor(t, t0, t1) {
   room('#cfe5dc', '#b5d3c6', '#e9e4d6', '#cfc8b4'); const lt = q12(t), un = M('s8:under');
@@ -575,7 +575,7 @@ function sceneEscape(t, t0, t1) {
   const kx = lerp(560, 600, k), ky = lerp(1400, 1100, k) - k2 * 120;
   if (k > 0) { ctx.save(); ctx.globalAlpha = k; const g = ctx.createLinearGradient(0, ky - 100, 0, ky + 420); g.addColorStop(0, 'rgba(255,240,180,.95)'); g.addColorStop(1, 'rgba(255,90,30,0)'); ctx.fillStyle = g;
     ctx.beginPath(); ctx.moveTo(kx - 60, ky - 80); ctx.quadraticCurveTo(kx - 90 + Math.sin(t * 40) * 15, ky + 200, kx - 30, ky + 440); ctx.quadraticCurveTo(kx + 40, ky + 200, kx + 60, ky - 80); ctx.closePath(); ctx.fill(); ctx.restore(); }
-  runner('CEO', C('CEO', { ...ME, x: kx, y: ky, s: 1.4, pose: k > .3 ? 'cheer' : 'run', face: k > .3 ? 'cheer' : 'shout', phase: lt * 36, lean: k > .3 ? 0 : .12, rot: k > .3 ? .2 : 0, noShadow: k > .1 }), lt, k > .3 ? 0 : 4, 60);
+  runner('CEO', C('CEO', { ...ME, x: kx, y: ky, s: .7, pose: k > .3 ? 'cheer' : 'run', face: k > .3 ? 'cheer' : 'shout', phase: lt * 36, lean: k > .3 ? 0 : .12, rot: k > .3 ? .2 : 0, noShadow: k > .1 }), lt, k > .3 ? 0 : 4, 30);
   if (k < .5) speedLines(t, 26, 1 - k * 2, '#ffffff', 29);
 }
 function sceneOutro(t, t0, t1) {

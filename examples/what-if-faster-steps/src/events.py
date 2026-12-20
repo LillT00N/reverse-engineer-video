@@ -28,7 +28,7 @@ bubbles = [
 ]
 actions = [
     [w('s4', 'beat'), w('s4', 'beat') + 1.3, 'ZOOM!', 540, 420, -6],
-    [w('s5', 'passing'), w('s5', 'passing') + 1.2, 'WHOOSH!', 540, 1220, 5],
+    [w('s5', 'passing'), w('s5', 'passing') + 1.2, 'WHOOSH!', 540, 860, 5],
     [w('s7', 'ka'), cut('s8') - 0.1, 'KA-BOOM!', 540, 560, -6],
     [w('s8', 'under'), cut('s9'), '10,000 STEPS!', 540, 1220, -4],
     [w('s9', 'escape'), w('s9', 'you'), 'ESCAPE VELOCITY!', 540, 560, -4],
