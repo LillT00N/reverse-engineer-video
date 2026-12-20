@@ -1,0 +1,11 @@
+{"lead": 0.15, "tail": 2.2, "voice": "am_michael", "speed": 1.12, "lines": [
+ {"id": "s1", "text": "What if humans never needed to sleep again?", "gap": 0.35},
+ {"id": "s2", "text": "No beds. No naps. No alarm clocks. Ever.", "gap": 0.3},
+ {"id": "s3", "text": "First, you get back about a third of your life. Eight extra hours, every single day.", "cap": "First, you get back about a third of your life. 8 extra hours, every single day.", "gap": 0.3},
+ {"id": "s4", "text": "Your boss sees it differently. Night shift for everyone!", "gap": 0.3},
+ {"id": "s5", "text": "Hospitals run all night, and doctors are never tired.", "gap": 0.3},
+ {"id": "s6", "text": "The army never sleeps either. Every guard stays wide awake.", "gap": 0.3},
+ {"id": "s7", "text": "Mattress companies go out of business overnight.", "gap": 0.35},
+ {"id": "s8", "text": "But by three in the morning, everyone is bored out of their minds.", "cap": "But by 3 in the morning, everyone is bored out of their minds.", "gap": 0.35},
+ {"id": "s9", "text": "Would you give up sleep forever? Tell me in the comments.", "gap": 0.0}
+]}

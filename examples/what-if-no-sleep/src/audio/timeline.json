@@ -1,0 +1,532 @@
+{
+ "duration": 33.28,
+ "lines": [
+  {
+   "id": "s1",
+   "start": 0.15,
+   "end": 2.464,
+   "text": "What if humans never needed to sleep again?",
+   "words": [
+    {
+     "w": "What",
+     "start": 0.15,
+     "end": 0.27
+    },
+    {
+     "w": "if",
+     "start": 0.27,
+     "end": 0.35
+    },
+    {
+     "w": "humans",
+     "start": 0.35,
+     "end": 0.73
+    },
+    {
+     "w": "never",
+     "start": 0.73,
+     "end": 1.17
+    },
+    {
+     "w": "needed",
+     "start": 1.17,
+     "end": 1.49
+    },
+    {
+     "w": "to",
+     "start": 1.49,
+     "end": 1.71
+    },
+    {
+     "w": "sleep",
+     "start": 1.71,
+     "end": 1.93
+    },
+    {
+     "w": "again?",
+     "start": 1.93,
+     "end": 2.21
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "start": 2.814,
+   "end": 5.464,
+   "text": "No beds. No naps. No alarm clocks. Ever.",
+   "words": [
+    {
+     "w": "No",
+     "start": 2.814,
+     "end": 2.954
+    },
+    {
+     "w": "beds.",
+     "start": 2.954,
+     "end": 3.214
+    },
+    {
+     "w": "No",
+     "start": 3.554,
+     "end": 3.614
+    },
+    {
+     "w": "naps.",
+     "start": 3.614,
+     "end": 3.934
+    },
+    {
+     "w": "No",
+     "start": 4.194,
+     "end": 4.274
+    },
+    {
+     "w": "alarm",
+     "start": 4.274,
+     "end": 4.514
+    },
+    {
+     "w": "clocks.",
+     "start": 4.514,
+     "end": 4.854
+    },
+    {
+     "w": "Ever.",
+     "start": 4.854,
+     "end": 5.334
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "start": 5.764,
+   "end": 10.439,
+   "text": "First, you get back about a third of your life. 8 extra hours, every single day.",
+   "words": [
+    {
+     "w": "First,",
+     "start": 5.764,
+     "end": 5.964
+    },
+    {
+     "w": "you",
+     "start": 6.124,
+     "end": 6.184
+    },
+    {
+     "w": "get",
+     "start": 6.184,
+     "end": 6.324
+    },
+    {
+     "w": "back",
+     "start": 6.324,
+     "end": 6.504
+    },
+    {
+     "w": "about",
+     "start": 6.504,
+     "end": 6.744
+    },
+    {
+     "w": "a",
+     "start": 6.744,
+     "end": 6.844
+    },
+    {
+     "w": "third",
+     "start": 6.844,
+     "end": 7.044
+    },
+    {
+     "w": "of",
+     "start": 7.044,
+     "end": 7.184
+    },
+    {
+     "w": "your",
+     "start": 7.184,
+     "end": 7.284
+    },
+    {
+     "w": "life.",
+     "start": 7.284,
+     "end": 7.544
+    },
+    {
+     "w": "8",
+     "start": 8.064,
+     "end": 8.264
+    },
+    {
+     "w": "extra",
+     "start": 8.264,
+     "end": 8.684
+    },
+    {
+     "w": "hours,",
+     "start": 8.684,
+     "end": 9.104
+    },
+    {
+     "w": "every",
+     "start": 9.104,
+     "end": 9.584
+    },
+    {
+     "w": "single",
+     "start": 9.584,
+     "end": 9.864
+    },
+    {
+     "w": "day.",
+     "start": 9.864,
+     "end": 10.244
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "start": 10.739,
+   "end": 13.738,
+   "text": "Your boss sees it differently. Night shift for everyone!",
+   "words": [
+    {
+     "w": "Your",
+     "start": 10.739,
+     "end": 10.839
+    },
+    {
+     "w": "boss",
+     "start": 10.839,
+     "end": 11.079
+    },
+    {
+     "w": "sees",
+     "start": 11.079,
+     "end": 11.399
+    },
+    {
+     "w": "it",
+     "start": 11.399,
+     "end": 11.579
+    },
+    {
+     "w": "differently.",
+     "start": 11.579,
+     "end": 11.879
+    },
+    {
+     "w": "Night",
+     "start": 12.639,
+     "end": 12.639
+    },
+    {
+     "w": "shift",
+     "start": 12.639,
+     "end": 12.899
+    },
+    {
+     "w": "for",
+     "start": 12.899,
+     "end": 13.159
+    },
+    {
+     "w": "everyone!",
+     "start": 13.159,
+     "end": 13.519
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "start": 14.038,
+   "end": 17.303,
+   "text": "Hospitals run all night, and doctors are never tired.",
+   "words": [
+    {
+     "w": "Hospitals",
+     "start": 14.038,
+     "end": 14.538
+    },
+    {
+     "w": "run",
+     "start": 14.538,
+     "end": 14.758
+    },
+    {
+     "w": "all",
+     "start": 14.758,
+     "end": 14.998
+    },
+    {
+     "w": "night,",
+     "start": 14.998,
+     "end": 15.298
+    },
+    {
+     "w": "and",
+     "start": 15.678,
+     "end": 15.738
+    },
+    {
+     "w": "doctors",
+     "start": 15.738,
+     "end": 16.138
+    },
+    {
+     "w": "are",
+     "start": 16.138,
+     "end": 16.378
+    },
+    {
+     "w": "never",
+     "start": 16.378,
+     "end": 16.578
+    },
+    {
+     "w": "tired.",
+     "start": 16.578,
+     "end": 16.978
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "start": 17.603,
+   "end": 21.3,
+   "text": "The army never sleeps either. Every guard stays wide awake.",
+   "words": [
+    {
+     "w": "The",
+     "start": 17.603,
+     "end": 17.683
+    },
+    {
+     "w": "army",
+     "start": 17.683,
+     "end": 17.903
+    },
+    {
+     "w": "never",
+     "start": 17.903,
+     "end": 18.243
+    },
+    {
+     "w": "sleeps",
+     "start": 18.243,
+     "end": 18.563
+    },
+    {
+     "w": "either.",
+     "start": 18.563,
+     "end": 19.103
+    },
+    {
+     "w": "Every",
+     "start": 19.723,
+     "end": 19.723
+    },
+    {
+     "w": "guard",
+     "start": 19.723,
+     "end": 19.983
+    },
+    {
+     "w": "stays",
+     "start": 19.983,
+     "end": 20.363
+    },
+    {
+     "w": "wide",
+     "start": 20.363,
+     "end": 20.643
+    },
+    {
+     "w": "awake.",
+     "start": 20.643,
+     "end": 21.103
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "start": 21.6,
+   "end": 24.155,
+   "text": "Mattress companies go out of business overnight.",
+   "words": [
+    {
+     "w": "Mattress",
+     "start": 21.6,
+     "end": 21.92
+    },
+    {
+     "w": "companies",
+     "start": 21.92,
+     "end": 22.34
+    },
+    {
+     "w": "go",
+     "start": 22.34,
+     "end": 22.84
+    },
+    {
+     "w": "out",
+     "start": 22.84,
+     "end": 23.02
+    },
+    {
+     "w": "of",
+     "start": 23.02,
+     "end": 23.12
+    },
+    {
+     "w": "business",
+     "start": 23.12,
+     "end": 23.44
+    },
+    {
+     "w": "overnight.",
+     "start": 23.44,
+     "end": 23.9
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "start": 24.505,
+   "end": 27.993,
+   "text": "But by 3 in the morning, everyone is bored out of their minds.",
+   "words": [
+    {
+     "w": "But",
+     "start": 24.505,
+     "end": 24.585
+    },
+    {
+     "w": "by",
+     "start": 24.585,
+     "end": 24.725
+    },
+    {
+     "w": "3",
+     "start": 24.725,
+     "end": 24.985
+    },
+    {
+     "w": "in",
+     "start": 24.985,
+     "end": 25.165
+    },
+    {
+     "w": "the",
+     "start": 25.165,
+     "end": 25.245
+    },
+    {
+     "w": "morning,",
+     "start": 25.245,
+     "end": 25.565
+    },
+    {
+     "w": "everyone",
+     "start": 25.985,
+     "end": 26.305
+    },
+    {
+     "w": "is",
+     "start": 26.305,
+     "end": 26.585
+    },
+    {
+     "w": "bored",
+     "start": 26.585,
+     "end": 26.825
+    },
+    {
+     "w": "out",
+     "start": 26.825,
+     "end": 27.125
+    },
+    {
+     "w": "of",
+     "start": 27.125,
+     "end": 27.225
+    },
+    {
+     "w": "their",
+     "start": 27.225,
+     "end": 27.325
+    },
+    {
+     "w": "minds.",
+     "start": 27.325,
+     "end": 27.625
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "start": 28.343,
+   "end": 31.08,
+   "text": "Would you give up sleep forever? Tell me in the comments.",
+   "words": [
+    {
+     "w": "Would",
+     "start": 28.343,
+     "end": 28.463
+    },
+    {
+     "w": "you",
+     "start": 28.463,
+     "end": 28.543
+    },
+    {
+     "w": "give",
+     "start": 28.543,
+     "end": 28.703
+    },
+    {
+     "w": "up",
+     "start": 28.703,
+     "end": 28.823
+    },
+    {
+     "w": "sleep",
+     "start": 28.823,
+     "end": 29.083
+    },
+    {
+     "w": "forever?",
+     "start": 29.083,
+     "end": 29.463
+    },
+    {
+     "w": "Tell",
+     "start": 30.003,
+     "end": 30.083
+    },
+    {
+     "w": "me",
+     "start": 30.083,
+     "end": 30.243
+    },
+    {
+     "w": "in",
+     "start": 30.243,
+     "end": 30.363
+    },
+    {
+     "w": "the",
+     "start": 30.363,
+     "end": 30.443
+    },
+    {
+     "w": "comments.",
+     "start": 30.443,
+     "end": 30.683
+    }
+   ]
+  }
+ ]
+}
