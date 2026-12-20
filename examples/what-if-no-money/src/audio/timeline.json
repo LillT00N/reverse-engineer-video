@@ -1,0 +1,587 @@
+{
+ "duration": 37.244,
+ "lines": [
+  {
+   "id": "s1",
+   "start": 0.15,
+   "end": 3.007,
+   "text": "What if all the money in the world disappeared overnight?",
+   "words": [
+    {
+     "w": "What",
+     "start": 0.15,
+     "end": 0.25
+    },
+    {
+     "w": "if",
+     "start": 0.25,
+     "end": 0.35
+    },
+    {
+     "w": "all",
+     "start": 0.35,
+     "end": 0.61
+    },
+    {
+     "w": "the",
+     "start": 0.61,
+     "end": 0.81
+    },
+    {
+     "w": "money",
+     "start": 0.81,
+     "end": 1.05
+    },
+    {
+     "w": "in",
+     "start": 1.05,
+     "end": 1.31
+    },
+    {
+     "w": "the",
+     "start": 1.31,
+     "end": 1.41
+    },
+    {
+     "w": "world",
+     "start": 1.41,
+     "end": 1.71
+    },
+    {
+     "w": "disappeared",
+     "start": 1.71,
+     "end": 2.15
+    },
+    {
+     "w": "overnight?",
+     "start": 2.15,
+     "end": 2.79
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "start": 3.357,
+   "end": 6.852,
+   "text": "No cash. No bank accounts. No credit cards. All gone.",
+   "words": [
+    {
+     "w": "No",
+     "start": 3.358,
+     "end": 3.498
+    },
+    {
+     "w": "cash.",
+     "start": 3.498,
+     "end": 3.738
+    },
+    {
+     "w": "No",
+     "start": 4.258,
+     "end": 4.358
+    },
+    {
+     "w": "bank",
+     "start": 4.358,
+     "end": 4.538
+    },
+    {
+     "w": "accounts.",
+     "start": 4.538,
+     "end": 4.838
+    },
+    {
+     "w": "No",
+     "start": 5.318,
+     "end": 5.398
+    },
+    {
+     "w": "credit",
+     "start": 5.398,
+     "end": 5.618
+    },
+    {
+     "w": "cards.",
+     "start": 5.618,
+     "end": 5.898
+    },
+    {
+     "w": "All",
+     "start": 6.297,
+     "end": 6.358
+    },
+    {
+     "w": "gone.",
+     "start": 6.358,
+     "end": 6.558
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "start": 7.152,
+   "end": 11.233,
+   "text": "Day one. The richest guy in town checks his bank account. Zero.",
+   "words": [
+    {
+     "w": "Day",
+     "start": 7.152,
+     "end": 7.272
+    },
+    {
+     "w": "one.",
+     "start": 7.272,
+     "end": 7.512
+    },
+    {
+     "w": "The",
+     "start": 7.792,
+     "end": 8.092
+    },
+    {
+     "w": "richest",
+     "start": 8.092,
+     "end": 8.252
+    },
+    {
+     "w": "guy",
+     "start": 8.252,
+     "end": 8.672
+    },
+    {
+     "w": "in",
+     "start": 8.672,
+     "end": 8.892
+    },
+    {
+     "w": "town",
+     "start": 8.892,
+     "end": 9.152
+    },
+    {
+     "w": "checks",
+     "start": 9.152,
+     "end": 9.452
+    },
+    {
+     "w": "his",
+     "start": 9.452,
+     "end": 9.692
+    },
+    {
+     "w": "bank",
+     "start": 9.692,
+     "end": 9.872
+    },
+    {
+     "w": "account.",
+     "start": 9.872,
+     "end": 10.272
+    },
+    {
+     "w": "Zero.",
+     "start": 10.752,
+     "end": 10.852
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "start": 11.533,
+   "end": 16.053,
+   "text": "Stores can't sell anything, so people start trading. One chicken for a haircut.",
+   "words": [
+    {
+     "w": "Stores",
+     "start": 11.533,
+     "end": 11.713
+    },
+    {
+     "w": "can't",
+     "start": 11.713,
+     "end": 12.233
+    },
+    {
+     "w": "sell",
+     "start": 12.233,
+     "end": 12.373
+    },
+    {
+     "w": "anything,",
+     "start": 12.373,
+     "end": 12.693
+    },
+    {
+     "w": "so",
+     "start": 12.693,
+     "end": 13.033
+    },
+    {
+     "w": "people",
+     "start": 13.033,
+     "end": 13.313
+    },
+    {
+     "w": "start",
+     "start": 13.313,
+     "end": 13.633
+    },
+    {
+     "w": "trading.",
+     "start": 13.633,
+     "end": 13.953
+    },
+    {
+     "w": "One",
+     "start": 14.773,
+     "end": 14.773
+    },
+    {
+     "w": "chicken",
+     "start": 14.773,
+     "end": 15.093
+    },
+    {
+     "w": "for",
+     "start": 15.093,
+     "end": 15.453
+    },
+    {
+     "w": "a",
+     "start": 15.453,
+     "end": 15.593
+    },
+    {
+     "w": "haircut.",
+     "start": 15.593,
+     "end": 15.773
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "start": 16.353,
+   "end": 18.737,
+   "text": "Your doctor now takes payment in sandwiches.",
+   "words": [
+    {
+     "w": "Your",
+     "start": 16.353,
+     "end": 16.433
+    },
+    {
+     "w": "doctor",
+     "start": 16.433,
+     "end": 16.673
+    },
+    {
+     "w": "now",
+     "start": 16.673,
+     "end": 16.993
+    },
+    {
+     "w": "takes",
+     "start": 16.993,
+     "end": 17.273
+    },
+    {
+     "w": "payment",
+     "start": 17.273,
+     "end": 17.693
+    },
+    {
+     "w": "in",
+     "start": 17.693,
+     "end": 17.893
+    },
+    {
+     "w": "sandwiches.",
+     "start": 17.893,
+     "end": 18.113
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "start": 19.037,
+   "end": 22.316,
+   "text": "Your boss can't pay anyone, so nobody shows up to work.",
+   "words": [
+    {
+     "w": "Your",
+     "start": 19.037,
+     "end": 19.117
+    },
+    {
+     "w": "boss",
+     "start": 19.117,
+     "end": 19.337
+    },
+    {
+     "w": "can't",
+     "start": 19.337,
+     "end": 19.717
+    },
+    {
+     "w": "pay",
+     "start": 19.717,
+     "end": 19.877
+    },
+    {
+     "w": "anyone,",
+     "start": 19.877,
+     "end": 20.337
+    },
+    {
+     "w": "so",
+     "start": 20.617,
+     "end": 20.797
+    },
+    {
+     "w": "nobody",
+     "start": 20.797,
+     "end": 21.157
+    },
+    {
+     "w": "shows",
+     "start": 21.157,
+     "end": 21.497
+    },
+    {
+     "w": "up",
+     "start": 21.497,
+     "end": 21.697
+    },
+    {
+     "w": "to",
+     "start": 21.697,
+     "end": 21.877
+    },
+    {
+     "w": "work.",
+     "start": 21.877,
+     "end": 22.077
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "start": 22.616,
+   "end": 25.326,
+   "text": "Even generals start trading their medals for snacks.",
+   "words": [
+    {
+     "w": "Even",
+     "start": 22.616,
+     "end": 22.816
+    },
+    {
+     "w": "generals",
+     "start": 22.816,
+     "end": 23.176
+    },
+    {
+     "w": "start",
+     "start": 23.176,
+     "end": 23.596
+    },
+    {
+     "w": "trading",
+     "start": 23.596,
+     "end": 23.896
+    },
+    {
+     "w": "their",
+     "start": 23.896,
+     "end": 24.116
+    },
+    {
+     "w": "medals",
+     "start": 24.116,
+     "end": 24.396
+    },
+    {
+     "w": "for",
+     "start": 24.396,
+     "end": 24.696
+    },
+    {
+     "w": "snacks.",
+     "start": 24.696,
+     "end": 24.896
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "start": 25.676,
+   "end": 30.713,
+   "text": "Week two. Someone starts trading shiny little tokens, and just like that, money is back.",
+   "words": [
+    {
+     "w": "Week",
+     "start": 25.676,
+     "end": 25.796
+    },
+    {
+     "w": "two.",
+     "start": 25.796,
+     "end": 26.096
+    },
+    {
+     "w": "Someone",
+     "start": 26.576,
+     "end": 26.816
+    },
+    {
+     "w": "starts",
+     "start": 26.816,
+     "end": 27.156
+    },
+    {
+     "w": "trading",
+     "start": 27.156,
+     "end": 27.416
+    },
+    {
+     "w": "shiny",
+     "start": 27.416,
+     "end": 27.856
+    },
+    {
+     "w": "little",
+     "start": 27.856,
+     "end": 28.156
+    },
+    {
+     "w": "tokens,",
+     "start": 28.156,
+     "end": 28.596
+    },
+    {
+     "w": "and",
+     "start": 28.956,
+     "end": 29.016
+    },
+    {
+     "w": "just",
+     "start": 29.016,
+     "end": 29.196
+    },
+    {
+     "w": "like",
+     "start": 29.196,
+     "end": 29.436
+    },
+    {
+     "w": "that,",
+     "start": 29.436,
+     "end": 29.656
+    },
+    {
+     "w": "money",
+     "start": 29.876,
+     "end": 29.996
+    },
+    {
+     "w": "is",
+     "start": 29.996,
+     "end": 30.256
+    },
+    {
+     "w": "back.",
+     "start": 30.256,
+     "end": 30.476
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "start": 31.064,
+   "end": 35.044,
+   "text": "Would you be rich or poor in a world without money? Tell me in the comments.",
+   "words": [
+    {
+     "w": "Would",
+     "start": 31.064,
+     "end": 31.164
+    },
+    {
+     "w": "you",
+     "start": 31.164,
+     "end": 31.264
+    },
+    {
+     "w": "be",
+     "start": 31.264,
+     "end": 31.384
+    },
+    {
+     "w": "rich",
+     "start": 31.384,
+     "end": 31.644
+    },
+    {
+     "w": "or",
+     "start": 31.644,
+     "end": 31.844
+    },
+    {
+     "w": "poor",
+     "start": 31.844,
+     "end": 32.084
+    },
+    {
+     "w": "in",
+     "start": 32.084,
+     "end": 32.324
+    },
+    {
+     "w": "a",
+     "start": 32.324,
+     "end": 32.404
+    },
+    {
+     "w": "world",
+     "start": 32.404,
+     "end": 32.644
+    },
+    {
+     "w": "without",
+     "start": 32.644,
+     "end": 33.004
+    },
+    {
+     "w": "money?",
+     "start": 33.004,
+     "end": 33.424
+    },
+    {
+     "w": "Tell",
+     "start": 33.884,
+     "end": 34.024
+    },
+    {
+     "w": "me",
+     "start": 34.024,
+     "end": 34.184
+    },
+    {
+     "w": "in",
+     "start": 34.184,
+     "end": 34.304
+    },
+    {
+     "w": "the",
+     "start": 34.304,
+     "end": 34.384
+    },
+    {
+     "w": "comments.",
+     "start": 34.384,
+     "end": 34.684
+    }
+   ]
+  }
+ ]
+}

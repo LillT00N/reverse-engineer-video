@@ -1,0 +1,11 @@
+{"lead": 0.15, "tail": 2.2, "voice": "am_michael", "speed": 1.12, "lines": [
+ {"id": "s1", "text": "What if all the money in the world disappeared overnight?", "gap": 0.35},
+ {"id": "s2", "text": "No cash. No bank accounts. No credit cards. All gone.", "gap": 0.3},
+ {"id": "s3", "text": "Day one. The richest guy in town checks his bank account. Zero.", "gap": 0.3},
+ {"id": "s4", "text": "Stores can't sell anything, so people start trading. One chicken for a haircut.", "gap": 0.3},
+ {"id": "s5", "text": "Your doctor now takes payment in sandwiches.", "gap": 0.3},
+ {"id": "s6", "text": "Your boss can't pay anyone, so nobody shows up to work.", "gap": 0.3},
+ {"id": "s7", "text": "Even generals start trading their medals for snacks.", "gap": 0.35},
+ {"id": "s8", "text": "Week two. Someone starts trading shiny little tokens, and just like that, money is back.", "gap": 0.35},
+ {"id": "s9", "text": "Would you be rich or poor in a world without money? Tell me in the comments.", "gap": 0.0}
+]}
